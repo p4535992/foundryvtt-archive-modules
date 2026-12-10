@@ -4,115 +4,85 @@ Catalogo dei progetti pubblici di [p4535992](https://github.com/p4535992) per Fo
 
 ## Template di riferimento
 
-| Template | Per iniziare | Foundry verificato | Ultima release |
-| --- | --- | --- | --- |
-| [JavaScript](https://github.com/p4535992/foundryvtt-module-template) | Moduli in JavaScript con Vite. | [v14](https://github.com/p4535992/foundryvtt-module-template/blob/main/src/module.json) | [14.1.2](https://github.com/p4535992/foundryvtt-module-template/releases/tag/14.1.2) |
-| [TypeScript](https://github.com/p4535992/foundryvtt-module-template-ts) | Moduli in TypeScript con Vite. | [v14](https://github.com/p4535992/foundryvtt-module-template-ts/blob/main/src/module.json) | [14.1.2](https://github.com/p4535992/foundryvtt-module-template-ts/releases/tag/14.1.2) |
-| [Compendium e Adventure](https://github.com/p4535992/foundryvtt-module-compendium-template) | Moduli di contenuto con compendi, diari e scene. Include i profili Compendium e Adventure. | [v14](https://github.com/p4535992/foundryvtt-module-compendium-template/blob/main/src/module.json) | [14.1.2](https://github.com/p4535992/foundryvtt-module-compendium-template/releases/tag/14.1.2) |
+| Template | Per iniziare | Foundry verificato |
+| --- | --- | --- |
+| [JavaScript](https://github.com/p4535992/foundryvtt-module-template) | Moduli in JavaScript con Vite. | [v14](https://github.com/p4535992/foundryvtt-module-template/blob/main/src/module.json) |
+| [TypeScript](https://github.com/p4535992/foundryvtt-module-template-ts) | Moduli in TypeScript con Vite. | [v14](https://github.com/p4535992/foundryvtt-module-template-ts/blob/main/src/module.json) |
+| [Compendium e Adventure](https://github.com/p4535992/foundryvtt-module-compendium-template) | Moduli di contenuto con compendi, diari e scene. Include i profili Compendium e Adventure. | [v14](https://github.com/p4535992/foundryvtt-module-compendium-template/blob/main/src/module.json) |
 
 ## Moduli aggiornati a Foundry VTT v14
 
-Il manifest del branch predefinito di ciascun modulo dichiara la compatibilità con v14. L’ultima colonna riporta la release stabile pubblicata nel repository indicato e la versione di Foundry verificata nel relativo tag.
+Il manifest del branch predefinito di ciascun modulo dichiara la compatibilità con v14.
 
-| Modulo | Funzione | Manifest del branch predefinito | Ultima release del repository |
-| --- | --- | --- | --- |
-| [Arms Reach](https://github.com/p4535992/foundryvtt-arms-reach) | Limita la distanza da cui i giocatori possono interagire con porte, token e altri oggetti della scena. | [v14](https://github.com/p4535992/foundryvtt-arms-reach/blob/main/src/module.json) | [14.0.1](https://github.com/p4535992/foundryvtt-arms-reach/releases/tag/14.0.1) ([Foundry v14](https://github.com/p4535992/foundryvtt-arms-reach/blob/14.0.1/src/module.json)) |
-| [Better Roll Tables](https://github.com/p4535992/foundryvtt-better-rolltables) | Estende le tabelle casuali, anche per generare tesori e oggetti magici. | [v14](https://github.com/p4535992/foundryvtt-better-rolltables/blob/master/src/module.json) | [14.0.0](https://github.com/p4535992/foundryvtt-better-rolltables/releases/tag/14.0.0) ([Foundry v14](https://github.com/p4535992/foundryvtt-better-rolltables/blob/14.0.0/src/module.json)) |
-| [Chat Media](https://github.com/p4535992/foundryvtt-chat-media) | Aggiunge immagini e video ai messaggi di chat. | [v14](https://github.com/p4535992/foundryvtt-chat-media/blob/master/src/module.json) | [14.0.1](https://github.com/p4535992/foundryvtt-chat-media/releases/tag/14.0.1) ([Foundry v14](https://github.com/p4535992/foundryvtt-chat-media/blob/14.0.1/src/module.json)) |
-| [Chat Portrait](https://github.com/p4535992/foundryvtt-chat-portrait) | Mostra il ritratto e i colori dell’attore nei messaggi di chat. | [v14](https://github.com/p4535992/foundryvtt-chat-portrait/blob/master/src/module.json) | [14.1.0](https://github.com/p4535992/foundryvtt-chat-portrait/releases/tag/14.1.0) ([Foundry v14](https://github.com/p4535992/foundryvtt-chat-portrait/blob/14.1.0/src/module.json)) |
-| [Compendium Themer](https://github.com/p4535992/foundryvtt-compendium-themer) | Personalizza banner, colori e stili nell’elenco dei compendi. | [v14](https://github.com/p4535992/foundryvtt-compendium-themer/blob/main/src/module.json) | **v14 nel sorgente** · [12.0.0](https://github.com/p4535992/foundryvtt-compendium-themer/releases/tag/12.0.0) ([Foundry v12](https://github.com/p4535992/foundryvtt-compendium-themer/blob/12.0.0/src/module.json)) |
-| [Playlist Importer](https://github.com/p4535992/foundryvtt-playlist-import) | Importa file audio nelle playlist di Foundry. | [v14](https://github.com/p4535992/foundryvtt-playlist-import/blob/master/src/module.json) | [14.0.1](https://github.com/p4535992/foundryvtt-playlist-import/releases/tag/14.0.1) ([Foundry v14](https://github.com/p4535992/foundryvtt-playlist-import/blob/14.0.1/src/module.json)) |
-| [PnP - Pointer and Pings!](https://github.com/p4535992/foundryvtt-pointer) | Aggiunge puntatori e ping personalizzabili sulla scena. | [v14](https://github.com/p4535992/foundryvtt-pointer/blob/master/src/module.json) | [14.0.0](https://github.com/p4535992/foundryvtt-pointer/releases/tag/14.0.0) ([Foundry v14](https://github.com/p4535992/foundryvtt-pointer/blob/14.0.0/src/module.json)) |
-| [Theatre Inserts](https://github.com/p4535992/fvtt-module-theatre) | Mette in scena ritratti e dialoghi in stile visual novel. | [v14](https://github.com/p4535992/fvtt-module-theatre/blob/master/src/module.json) | **v14 nel sorgente** · [2.9.1](https://github.com/p4535992/fvtt-module-theatre/releases/tag/2.9.1) ([Foundry v11](https://github.com/p4535992/fvtt-module-theatre/blob/2.9.1/src/module.json)) |
+| Modulo | Funzione | Manifest del branch predefinito |
+| --- | --- | --- |
+| [Arms Reach](https://github.com/p4535992/foundryvtt-arms-reach) | Limita la distanza da cui i giocatori possono interagire con porte, token e altri oggetti della scena. | [v14](https://github.com/p4535992/foundryvtt-arms-reach/blob/main/src/module.json) |
+| [Better Roll Tables](https://github.com/p4535992/foundryvtt-better-rolltables) | Estende le tabelle casuali, anche per generare tesori e oggetti magici. | [v14](https://github.com/p4535992/foundryvtt-better-rolltables/blob/master/src/module.json) |
+| [Chat Media](https://github.com/p4535992/foundryvtt-chat-media) | Aggiunge immagini e video ai messaggi di chat. | [v14](https://github.com/p4535992/foundryvtt-chat-media/blob/master/src/module.json) |
+| [Chat Portrait](https://github.com/p4535992/foundryvtt-chat-portrait) | Mostra il ritratto e i colori dell’attore nei messaggi di chat. | [v14](https://github.com/p4535992/foundryvtt-chat-portrait/blob/master/src/module.json) |
+| [Compendium Themer](https://github.com/p4535992/foundryvtt-compendium-themer) | Personalizza banner, colori e stili nell’elenco dei compendi. | [v14](https://github.com/p4535992/foundryvtt-compendium-themer/blob/main/src/module.json) |
+| [Playlist Importer](https://github.com/p4535992/foundryvtt-playlist-import) | Importa file audio nelle playlist di Foundry. | [v14](https://github.com/p4535992/foundryvtt-playlist-import/blob/master/src/module.json) |
+| [PnP - Pointer and Pings!](https://github.com/p4535992/foundryvtt-pointer) | Aggiunge puntatori e ping personalizzabili sulla scena. | [v14](https://github.com/p4535992/foundryvtt-pointer/blob/master/src/module.json) |
+| [Theatre Inserts](https://github.com/p4535992/fvtt-module-theatre) | Mette in scena ritratti e dialoghi in stile visual novel. | [v14](https://github.com/p4535992/fvtt-module-theatre/blob/master/src/module.json) |
 
-## TODO — moduli da aggiornare a v14
+## Pre v14
 
-Questi moduli pubblici, compresi i fork mantenuti, dichiarano ancora una versione precedente nel manifest. Sono raggruppati per l’ultima generazione di Foundry verificata sul branch predefinito.
-
-<details open>
-<summary>Foundry v13 · 5 moduli</summary>
-
-- [Comprehend Languages](https://github.com/p4535992/foundryvtt-comprehend-languages)
-- [Pin Cushion](https://github.com/p4535992/foundryvtt-pin-cushion)
-- [Safety Tools](https://github.com/p4535992/foundryvtt-safety-tools)
-- [Scene Transitions](https://github.com/p4535992/foundryvtt-scene-transitions)
-- [Token Factions](https://github.com/p4535992/foundryvtt-token-factions)
-
-</details>
-
-<details>
-<summary>Foundry v12 · 13 moduli</summary>
-
-- [Additional FoundryVTT Cards](https://github.com/p4535992/foundryvtt-additional-cards)
-- [Additional Icons](https://github.com/p4535992/foundryvtt-additional-icons)
-- [Additional Token Frames](https://github.com/p4535992/foundryvtt-additional-token-frames)
-- [Border Control](https://github.com/p4535992/foundryvtt-border-control)
-- [Broderick's Compendium: Plants and Fungi Across the Realm](https://github.com/p4535992/foundryvtt-brodericks-compendium)
-- [Compendiums Mix for DnD5e Public](https://github.com/p4535992/foundryvtt-compendiums-mix-dnd5e)
-- [External Actor Viewer](https://github.com/p4535992/foundryvtt-external-actor-viewer)
-- [Hidden Entity Links](https://github.com/p4535992/foundryvtt-hidden-entity-links)
-- [Potion Crafting & Gathering](https://github.com/p4535992/foundryvtt-potion-crafting-and-gathering)
-- [Rarity Colors](https://github.com/p4535992/foundryvtt-rarity-colors)
-- [Transfer Stuff & BackPack Manager](https://github.com/p4535992/foundryvtt-transfer-stuff)
-- [ViNo - Visual Interactive Novel Overlay](https://github.com/p4535992/foundryvtt-vino)
-- [Vision Toolkit](https://github.com/p4535992/foundryvtt-vision-toolkit)
-
-</details>
-
-<details>
-<summary>Foundry v11 · 23 moduli</summary>
-
-- [Automated Evocations Variant - Companion Manager](https://github.com/p4535992/foundryvtt-automated-evocations-variant)
-- [Automated Polymorpher Manager](https://github.com/p4535992/foundryvtt-automated-polymorpher)
-- [Better Harvesting & Looting](https://github.com/p4535992/foundryvtt-harvester)
-- [Choices Plus](https://github.com/p4535992/foundryvtt-choices-plus)
-- [Combat HP Display](https://github.com/p4535992/foundryvtt-combat-hp-display)
-- [Creature Loot Crafting & Gathering](https://github.com/p4535992/foundryvtt-creature-loot-crafting-and-gathering)
-- [Equipment Paper Doll](https://github.com/p4535992/foundryvtt-equipement-paper-doll)
-- [FoundryVTT Compendiums Mix Dnd5e Map](https://github.com/p4535992/foundryvtt-compendiums-mix-dnd5e-map)
-- [Go to or pull player](https://github.com/p4535992/foundryvtt-go-to-or-pull-player)
-- [Introduce Me](https://github.com/p4535992/foundryvtt-introduce-me)
-- [Item automatic bonus dnd5e](https://github.com/p4535992/foundryvtt-item-automatic-bonus-dnd5e)
-- [Item Piles: Workbench](https://github.com/p4535992/foundryvtt-itempiles-workbench)
-- [Items Link Tree](https://github.com/p4535992/foundryvtt-item-link-tree)
-- [Lazy Money](https://github.com/p4535992/foundryvtt-lazymoney-dnd5e)
-- [Library: Fuzzy Foundry Lib](https://github.com/p4535992/foundryvtt-fuzzy-foundry-lib)
-- [Luck Points (Dnd5e)](https://github.com/p4535992/foundryvtt-luckpoints-dnd5e)
-- [Magic Items](https://github.com/p4535992/magic-items-2)
-- [Sadness Chan](https://github.com/p4535992/foundryvtt-sadness-chan)
-- [Smart Target Variant](https://github.com/p4535992/foundryvtt-smart-target-variant)
-- [Terre Selvagge (Dnd5e)](https://github.com/p4535992/foundryvtt-terre-selvagge-dnd5e)
-- [Tidy doll-inventory](https://github.com/p4535992/foundryvtt-tidy-doll-inventory)
-- [Token Hotbar](https://github.com/p4535992/foundryvtt-token-hotbar)
-- [Variant Encumbrance+Midi](https://github.com/p4535992/foundryvtt-variant-encumbrance-dnd5e)
-
-</details>
-
-<details>
-<summary>Foundry v10 · 11 moduli</summary>
-
-- [Additional Animated Effects](https://github.com/p4535992/foundryvtt-additional-animated-effects)
-- [Character Actions List dnd5e (Variant)](https://github.com/p4535992/foundryvtt-character-actions-dnd5e)
-- [Environment Interaction Multisystem](https://github.com/p4535992/foundryvtt-environment-interaction-multisystem)
-- [Final Blow](https://github.com/p4535992/foundryvtt-final-blow)
-- [Foundry Community Macros Collection Variant](https://github.com/p4535992/foundryvtt-community-macros-variant)
-- [Library: Active effect manager](https://github.com/p4535992/foundryvtt-active-effect-manager-lib)
-- [LightsHUD+ATE](https://github.com/p4535992/foundryvtt-lights-hud-ate)
-- [Multiclass Spellbook Filter](https://github.com/p4535992/foundryvtt-spell-class-filter-dnd5e)
-- [Sidebar Context](https://github.com/p4535992/foundryvtt-sidebar-context)
-- [Small World Plus](https://github.com/p4535992/foundryvtt-small-world)
-- [Smart Doors](https://github.com/p4535992/foundryvtt-smart-doors)
-
-</details>
-
-<details>
-<summary>Foundry v9 · 1 modulo</summary>
-
-- [CommunityLighting by Blitz](https://github.com/p4535992/fvtt-CommunityLighting)
-
-</details>
-
-**TODO da verificare.** Il repository [Conditional Visibility (2023)](https://github.com/p4535992/foundryvtt-conditional-visibility) contiene gli appunti per Foundry v10. Il branch predefinito contiene solo README e licenza. La precedente implementazione è elencata tra gli archivi.
+| Modulo (TODO) | Ultima versione Foundry verificata |
+| --- | --- |
+| [Comprehend Languages](https://github.com/p4535992/foundryvtt-comprehend-languages) | [v13](https://github.com/p4535992/foundryvtt-comprehend-languages/blob/master/static/module.json) |
+| [Pin Cushion](https://github.com/p4535992/foundryvtt-pin-cushion) | [v13](https://github.com/p4535992/foundryvtt-pin-cushion/blob/master/src/module.json) |
+| [Safety Tools](https://github.com/p4535992/foundryvtt-safety-tools) | [v13](https://github.com/p4535992/foundryvtt-safety-tools/blob/main/src/module.json) |
+| [Scene Transitions](https://github.com/p4535992/foundryvtt-scene-transitions) | [v13](https://github.com/p4535992/foundryvtt-scene-transitions/blob/master/src/module.json) |
+| [Token Factions](https://github.com/p4535992/foundryvtt-token-factions) | [v13](https://github.com/p4535992/foundryvtt-token-factions/blob/master/src/module.json) |
+| [Additional FoundryVTT Cards](https://github.com/p4535992/foundryvtt-additional-cards) | [v12](https://github.com/p4535992/foundryvtt-additional-cards/blob/master/src/module.json) |
+| [Additional Icons](https://github.com/p4535992/foundryvtt-additional-icons) | [v12](https://github.com/p4535992/foundryvtt-additional-icons/blob/main/src/module.json) |
+| [Additional Token Frames](https://github.com/p4535992/foundryvtt-additional-token-frames) | [v12](https://github.com/p4535992/foundryvtt-additional-token-frames/blob/master/src/module.json) |
+| [Border Control](https://github.com/p4535992/foundryvtt-border-control) | [v12](https://github.com/p4535992/foundryvtt-border-control/blob/master/src/module.json) |
+| [Broderick's Compendium: Plants and Fungi Across the Realm](https://github.com/p4535992/foundryvtt-brodericks-compendium) | [v12](https://github.com/p4535992/foundryvtt-brodericks-compendium/blob/master/src/module.json) |
+| [Compendiums Mix for DnD5e Public](https://github.com/p4535992/foundryvtt-compendiums-mix-dnd5e) | [v12](https://github.com/p4535992/foundryvtt-compendiums-mix-dnd5e/blob/master/src/module.json) |
+| [External Actor Viewer](https://github.com/p4535992/foundryvtt-external-actor-viewer) | [v12](https://github.com/p4535992/foundryvtt-external-actor-viewer/blob/main/foundryvtt-module/src/module.json) |
+| [Hidden Entity Links](https://github.com/p4535992/foundryvtt-hidden-entity-links) | [v12](https://github.com/p4535992/foundryvtt-hidden-entity-links/blob/master/src/module.json) |
+| [Potion Crafting & Gathering](https://github.com/p4535992/foundryvtt-potion-crafting-and-gathering) | [v12](https://github.com/p4535992/foundryvtt-potion-crafting-and-gathering/blob/master/src/module.json) |
+| [Rarity Colors](https://github.com/p4535992/foundryvtt-rarity-colors) | [v12](https://github.com/p4535992/foundryvtt-rarity-colors/blob/master/src/module.json) |
+| [Transfer Stuff & BackPack Manager](https://github.com/p4535992/foundryvtt-transfer-stuff) | [v12](https://github.com/p4535992/foundryvtt-transfer-stuff/blob/main/src/module.json) |
+| [ViNo - Visual Interactive Novel Overlay](https://github.com/p4535992/foundryvtt-vino) | [v12](https://github.com/p4535992/foundryvtt-vino/blob/master/src/module.json) |
+| [Vision Toolkit](https://github.com/p4535992/foundryvtt-vision-toolkit) | [v12](https://github.com/p4535992/foundryvtt-vision-toolkit/blob/master/src/module.json) |
+| [Better Harvesting & Looting](https://github.com/p4535992/foundryvtt-harvester) | [v11.315](https://github.com/p4535992/foundryvtt-harvester/blob/master/src/module.json) |
+| [Magic Items](https://github.com/p4535992/magic-items-2) | [v11.315](https://github.com/p4535992/magic-items-2/blob/master/src/module.json) |
+| [Automated Evocations Variant - Companion Manager](https://github.com/p4535992/foundryvtt-automated-evocations-variant) | [v11](https://github.com/p4535992/foundryvtt-automated-evocations-variant/blob/master/src/module.json) |
+| [Automated Polymorpher Manager](https://github.com/p4535992/foundryvtt-automated-polymorpher) | [v11](https://github.com/p4535992/foundryvtt-automated-polymorpher/blob/main/src/module.json) |
+| [Choices Plus](https://github.com/p4535992/foundryvtt-choices-plus) | [v11](https://github.com/p4535992/foundryvtt-choices-plus/blob/master/src/module.json) |
+| [Combat HP Display](https://github.com/p4535992/foundryvtt-combat-hp-display) | [v11](https://github.com/p4535992/foundryvtt-combat-hp-display/blob/main/src/module.json) |
+| [Creature Loot Crafting & Gathering](https://github.com/p4535992/foundryvtt-creature-loot-crafting-and-gathering) | [v11](https://github.com/p4535992/foundryvtt-creature-loot-crafting-and-gathering/blob/master/src/module.json) |
+| [Equipment Paper Doll](https://github.com/p4535992/foundryvtt-equipement-paper-doll) | [v11](https://github.com/p4535992/foundryvtt-equipement-paper-doll/blob/master/src/module.json) |
+| [FoundryVTT Compendiums Mix Dnd5e Map](https://github.com/p4535992/foundryvtt-compendiums-mix-dnd5e-map) | [v11](https://github.com/p4535992/foundryvtt-compendiums-mix-dnd5e-map/blob/main/src/module.json) |
+| [Go to or pull player](https://github.com/p4535992/foundryvtt-go-to-or-pull-player) | [v11](https://github.com/p4535992/foundryvtt-go-to-or-pull-player/blob/master/src/module.json) |
+| [Introduce Me](https://github.com/p4535992/foundryvtt-introduce-me) | [v11](https://github.com/p4535992/foundryvtt-introduce-me/blob/main/src/module.json) |
+| [Item automatic bonus dnd5e](https://github.com/p4535992/foundryvtt-item-automatic-bonus-dnd5e) | [v11](https://github.com/p4535992/foundryvtt-item-automatic-bonus-dnd5e/blob/main/src/module.json) |
+| [Item Piles: Workbench](https://github.com/p4535992/foundryvtt-itempiles-workbench) | [v11](https://github.com/p4535992/foundryvtt-itempiles-workbench/blob/main/src/module.json) |
+| [Items Link Tree](https://github.com/p4535992/foundryvtt-item-link-tree) | [v11](https://github.com/p4535992/foundryvtt-item-link-tree/blob/main/src/module.json) |
+| [Lazy Money](https://github.com/p4535992/foundryvtt-lazymoney-dnd5e) | [v11](https://github.com/p4535992/foundryvtt-lazymoney-dnd5e/blob/master/src/module.json) |
+| [Library: Fuzzy Foundry Lib](https://github.com/p4535992/foundryvtt-fuzzy-foundry-lib) | [v11](https://github.com/p4535992/foundryvtt-fuzzy-foundry-lib/blob/master/src/module.json) |
+| [Luck Points (Dnd5e)](https://github.com/p4535992/foundryvtt-luckpoints-dnd5e) | [v11](https://github.com/p4535992/foundryvtt-luckpoints-dnd5e/blob/master/src/module.json) |
+| [Sadness Chan](https://github.com/p4535992/foundryvtt-sadness-chan) | [v11](https://github.com/p4535992/foundryvtt-sadness-chan/blob/master/src/module.json) |
+| [Smart Target Variant](https://github.com/p4535992/foundryvtt-smart-target-variant) | [v11](https://github.com/p4535992/foundryvtt-smart-target-variant/blob/main/module.json) |
+| [Terre Selvagge (Dnd5e)](https://github.com/p4535992/foundryvtt-terre-selvagge-dnd5e) | [v11](https://github.com/p4535992/foundryvtt-terre-selvagge-dnd5e/blob/main/src/module.json) |
+| [Tidy doll-inventory](https://github.com/p4535992/foundryvtt-tidy-doll-inventory) | [v11](https://github.com/p4535992/foundryvtt-tidy-doll-inventory/blob/master/src/module.json) |
+| [Token Hotbar](https://github.com/p4535992/foundryvtt-token-hotbar) | [v11](https://github.com/p4535992/foundryvtt-token-hotbar/blob/master/src/module.json) |
+| [Variant Encumbrance+Midi](https://github.com/p4535992/foundryvtt-variant-encumbrance-dnd5e) | [v11](https://github.com/p4535992/foundryvtt-variant-encumbrance-dnd5e/blob/master/src/module.json) |
+| [Additional Animated Effects](https://github.com/p4535992/foundryvtt-additional-animated-effects) | [v10](https://github.com/p4535992/foundryvtt-additional-animated-effects/blob/main/src/module.json) |
+| [Character Actions List dnd5e (Variant)](https://github.com/p4535992/foundryvtt-character-actions-dnd5e) | [v10](https://github.com/p4535992/foundryvtt-character-actions-dnd5e/blob/main/src/module.json) |
+| [Conditional Visibility (2023)](https://github.com/p4535992/foundryvtt-conditional-visibility) | Da verificare · [il README cita v10](https://github.com/p4535992/foundryvtt-conditional-visibility#readme) |
+| [Environment Interaction Multisystem](https://github.com/p4535992/foundryvtt-environment-interaction-multisystem) | [v10](https://github.com/p4535992/foundryvtt-environment-interaction-multisystem/blob/main/src/module.json) |
+| [Final Blow](https://github.com/p4535992/foundryvtt-final-blow) | [v10](https://github.com/p4535992/foundryvtt-final-blow/blob/main/src/module.json) |
+| [Foundry Community Macros Collection Variant](https://github.com/p4535992/foundryvtt-community-macros-variant) | [v10](https://github.com/p4535992/foundryvtt-community-macros-variant/blob/main/src/module.json) |
+| [Library: Active effect manager](https://github.com/p4535992/foundryvtt-active-effect-manager-lib) | [v10](https://github.com/p4535992/foundryvtt-active-effect-manager-lib/blob/main/src/module.json) |
+| [LightsHUD+ATE](https://github.com/p4535992/foundryvtt-lights-hud-ate) | [v10](https://github.com/p4535992/foundryvtt-lights-hud-ate/blob/master/src/module.json) |
+| [Multiclass Spellbook Filter](https://github.com/p4535992/foundryvtt-spell-class-filter-dnd5e) | [v10](https://github.com/p4535992/foundryvtt-spell-class-filter-dnd5e/blob/main/src/module.json) |
+| [Sidebar Context](https://github.com/p4535992/foundryvtt-sidebar-context) | [v10](https://github.com/p4535992/foundryvtt-sidebar-context/blob/master/src/module.json) |
+| [Small World Plus](https://github.com/p4535992/foundryvtt-small-world) | [v10](https://github.com/p4535992/foundryvtt-small-world/blob/master/src/module.json) |
+| [Smart Doors](https://github.com/p4535992/foundryvtt-smart-doors) | [v10](https://github.com/p4535992/foundryvtt-smart-doors/blob/develop/src/module.json) |
+| [CommunityLighting by Blitz](https://github.com/p4535992/fvtt-CommunityLighting) | [v9](https://github.com/p4535992/fvtt-CommunityLighting/blob/master/src/module.json) |
 
 ## Moduli pubblici archiviati
 
