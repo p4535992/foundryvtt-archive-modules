@@ -1,6 +1,6 @@
 # Foundry VTT Modules and Templates
 
-A catalog of [p4535992](https://github.com/p4535992)’s public projects for Foundry Virtual Tabletop. Last updated December 10, 2026.
+A catalog of [p4535992](https://github.com/p4535992)’s public projects for Foundry Virtual Tabletop. Last updated December 12, 2026.
 
 ## Reference templates
 
@@ -12,7 +12,7 @@ A catalog of [p4535992](https://github.com/p4535992)’s public projects for Fou
 
 ## Modules updated for Foundry VTT v14
 
-Each module’s manifest on its default branch declares compatibility with Foundry VTT v14.
+These modules target Foundry VTT v14 on their default branches. Pin Cushion is still in development, so its manifest does not yet declare `compatibility.verified`.
 
 | Module | What it does | Default branch manifest |
 | --- | --- | --- |
@@ -21,7 +21,8 @@ Each module’s manifest on its default branch declares compatibility with Found
 | [Chat Media](https://github.com/p4535992/foundryvtt-chat-media) | Adds image and video support to chat messages. | [v14](https://github.com/p4535992/foundryvtt-chat-media/blob/master/src/module.json) |
 | [Chat Portrait](https://github.com/p4535992/foundryvtt-chat-portrait) | Displays the actor’s portrait and colors in chat messages. | [v14](https://github.com/p4535992/foundryvtt-chat-portrait/blob/master/src/module.json) |
 | [Compendium Themer](https://github.com/p4535992/foundryvtt-compendium-themer) | Customizes banners, colors, and styles in the compendium directory. | [v14](https://github.com/p4535992/foundryvtt-compendium-themer/blob/main/src/module.json) |
-| [Playlist Importer](https://github.com/p4535992/foundryvtt-playlist-import) | Imports audio files into Foundry playlists. | [v14](https://github.com/p4535992/foundryvtt-playlist-import/blob/master/src/module.json) |
+| [Pin Cushion](https://github.com/p4535992/foundryvtt-pin-cushion) | Links map pins to journal entries and lets you customize pin icons and labels. | [v14](https://github.com/p4535992/foundryvtt-pin-cushion/blob/main/src/module.json) (in development) |
+| [Playlist Importer](https://github.com/p4535992/foundryvtt-playlist-import) | Imports audio files into Foundry playlists. | [v14](https://github.com/p4535992/foundryvtt-playlist-import/blob/main/src/module.json) |
 | [PnP - Pointer and Pings!](https://github.com/p4535992/foundryvtt-pointer) | Adds customizable pointers and pings to scenes. | [v14](https://github.com/p4535992/foundryvtt-pointer/blob/master/src/module.json) |
 | [Theatre Inserts](https://github.com/p4535992/fvtt-module-theatre) | Displays portraits and dialogue in a visual novel style. | [v14](https://github.com/p4535992/fvtt-module-theatre/blob/master/src/module.json) |
 
@@ -30,7 +31,6 @@ Each module’s manifest on its default branch declares compatibility with Found
 | Module (TODO) | Last verified Foundry version |
 | --- | --- |
 | [Comprehend Languages](https://github.com/p4535992/foundryvtt-comprehend-languages) | [v13](https://github.com/p4535992/foundryvtt-comprehend-languages/blob/master/static/module.json) |
-| [Pin Cushion](https://github.com/p4535992/foundryvtt-pin-cushion) | [v13](https://github.com/p4535992/foundryvtt-pin-cushion/blob/master/src/module.json) |
 | [Safety Tools](https://github.com/p4535992/foundryvtt-safety-tools) | [v13](https://github.com/p4535992/foundryvtt-safety-tools/blob/main/src/module.json) |
 | [Scene Transitions](https://github.com/p4535992/foundryvtt-scene-transitions) | [v13](https://github.com/p4535992/foundryvtt-scene-transitions/blob/master/src/module.json) |
 | [Token Factions](https://github.com/p4535992/foundryvtt-token-factions) | [v13](https://github.com/p4535992/foundryvtt-token-factions/blob/master/src/module.json) |
