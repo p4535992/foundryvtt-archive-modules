@@ -26,6 +26,7 @@ These modules target Foundry VTT v14 on their default branches.
 | [Playlist Importer](https://github.com/p4535992/foundryvtt-playlist-import) | Imports audio files into Foundry playlists. | [v14](https://github.com/p4535992/foundryvtt-playlist-import/blob/main/src/module.json) |
 | [PnP - Pointer and Pings!](https://github.com/p4535992/foundryvtt-pointer) | Adds customizable pointers and pings to scenes. | [v14](https://github.com/p4535992/foundryvtt-pointer/blob/master/src/module.json) |
 | [Theatre Inserts](https://github.com/p4535992/fvtt-module-theatre) | Displays portraits and dialogue in a visual novel style. | [v14](https://github.com/p4535992/fvtt-module-theatre/blob/master/src/module.json) |
+| [Magic Items](https://github.com/p4535992/foundryvtt-magic-items) | Magic Items. | [v14](https://github.com/p4535992/foundryvtt-magic-items/blob/master/src/module.json) |
 
 ## Pre-v14
 
