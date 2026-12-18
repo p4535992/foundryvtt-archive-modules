@@ -8,6 +8,7 @@ A catalog of [p4535992](https://github.com/p4535992)’s public projects for Fou
 | --- | --- | --- |
 | [JavaScript](https://github.com/p4535992/foundryvtt-module-template) | Build JavaScript modules with Vite. | [v14](https://github.com/p4535992/foundryvtt-module-template/blob/main/src/module.json) |
 | [TypeScript](https://github.com/p4535992/foundryvtt-module-template-ts) | Build TypeScript modules with Vite. | [v14](https://github.com/p4535992/foundryvtt-module-template-ts/blob/main/src/module.json) |
+| [Svelte](https://github.com/p4535992/foundryvtt-module-template-svelte) | Build modules with Svelte 5, TypeScript, and Vite. | [v14](https://github.com/p4535992/foundryvtt-module-template-svelte/blob/main/src/module.json) |
 | [Compendium and Adventure](https://github.com/p4535992/foundryvtt-module-compendium-template) | Create content modules with compendiums, journals, and scenes. Includes Compendium and Adventure profiles. | [v14](https://github.com/p4535992/foundryvtt-module-compendium-template/blob/main/src/module.json) |
 
 ## Modules updated for Foundry VTT v14
