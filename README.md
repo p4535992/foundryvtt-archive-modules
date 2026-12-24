@@ -10,7 +10,6 @@ A catalog of [p4535992](https://github.com/p4535992)’s public projects for Fou
 | [TypeScript](https://github.com/p4535992/foundryvtt-module-template-ts) | Build TypeScript modules with Vite. | [v14](https://github.com/p4535992/foundryvtt-module-template-ts/blob/main/src/module.json) |
 | [Svelte](https://github.com/p4535992/foundryvtt-module-template-svelte) | Build modules with Svelte 5, TypeScript, and Vite. | [v14](https://github.com/p4535992/foundryvtt-module-template-svelte/blob/main/src/module.json) |
 | [Compendium and Adventure](https://github.com/p4535992/foundryvtt-module-compendium-template) | Create content modules with compendiums, journals, and scenes. Includes Compendium and Adventure profiles. | [v14](https://github.com/p4535992/foundryvtt-module-compendium-template/blob/main/src/module.json) |
-| [Lazrius’ TypeScript Module Template](https://github.com/p4535992/FoundryVTT-Typescript-Module-Template) | Start a TypeScript module for Foundry 0.8.x using Lazrius’ template. 
 
 ## Modules for Foundry VTT v14
 
