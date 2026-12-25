@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-12-25.
 
-This is the shared part of the rebuilt campaign module catalog. It contains 50 packages with a published v14 verification declaration. Use it with **[D&D5e](FVTT-V14-MODULES-DND5E.md)** or **[Pathfinder 2e](FVTT-V14-MODULES-PF2E.md)**. System-sensitive utilities are conditional, not a claim that every feature works identically on both systems.
+This is the shared part of the rebuilt campaign module catalog. It contains 60 packages with a published v14 verification declaration. Use it with **[D&D5e](FVTT-V14-MODULES-DND5E.md)**, **[Pathfinder 2e](FVTT-V14-MODULES-PF2E.md)** or **[Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md)**. The baseline is [Foundry VTT 14.371](https://foundryvtt.com/releases/14.371). System-sensitive utilities are conditional, not a claim that every feature works identically on both systems.
 
 [Repository catalog](../README.md) | [Asset guidelines](FVTT-ASSET-GUIDELINES.md)
 
@@ -16,9 +16,13 @@ This is the shared part of the rebuilt campaign module catalog. It contains 50 p
 
 The **Core verified** column records the publisher-declared Foundry version visible on the linked official package page when reviewed. It is not the module's own version and is not an independent runtime test. A higher verified build or an open-ended compatibility range does not guarantee support on every v14 build. Open the package page and select a release whose manifest explicitly permits your exact Foundry and game-system versions. Follow the published dependency relationships rather than treating this list as a lockfile. No settings exports are included.
 
+**Review scope:** official package listings for the selected entries were reviewed against the current v14 ecosystem on 2026-12-25. Registry verification values are reproduced as displayed; individual release records may lag, and a system shown as supported is not proof of testing with its latest release. Release numbers in notes are selected snapshots, not a fully resolved dependency set. Migration tables retain historical evidence where a package has not been re-reviewed. Treat every conditional entry as a candidate for a cloned-world test, not a certified combination.
+
 ## Start with a small stack
 
 Start with the unmodified game system, then add dependencies and a small set of quality-of-life modules (Ownership Viewer, Cautious Gamemaster's Pack, Safety Tools, and Dice So Nice if desired). Add preparation tools when needed. Add combat, inventory, and audiovisual automation in separate batches, testing as a GM and a player. Avoid installing multiple modules that modify the same hook, roll, vision rule, calendar, tracker or interface.
+
+**Choose one workflow per feature:** native calendar or one calendar extension; native effects or one display extension; native combat tracker or one tracker replacement; native token artwork selection or one indexing workflow. Add system-specific rules automation only from the appropriate system catalog. In particular, do not install the D&D5e automation stack in PF2e or WFRP4e. Avoid treating the shared catalog as an enable-all preset.
 
 ## Libraries and foundations
 
@@ -30,6 +34,7 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | Dependency | [Tagger](https://foundryvtt.com/packages/tagger) | 14 | Identify scene objects by tags; useful for macros and automation. |
 | Conditional | [Advanced Macros](https://foundryvtt.com/packages/advanced-macros) | 14 | Advanced macro execution and arguments. Only run trusted macros; GM execution is privileged. Recent releases require 14.371+. |
 | Conditional | [Library: Scene Packer](https://foundryvtt.com/packages/scene-packer) | 14 | Preserve scene and document references in portable content; install for packages that require it. |
+| Dependency | [Token Action HUD Core](https://foundryvtt.com/packages/token-action-hud-core) | 14.468 (listing anomaly) | Shared dependency for the D&D5e and WFRP adapters. Version 2.1.2 lists a core range of 13.351–14.999; the registry's verified build 14.468 is anomalous, not the current stable core. Select compatible core and adapter releases together; 2.1.1 was listed as verified on 14.360. |
 
 ## GM and player quality of life
 
@@ -45,6 +50,8 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | Optional | [Monk's Little Details](https://foundryvtt.com/packages/monks-little-details) | 14 | Interface and token control improvements; check overlap with system features. |
 | Optional | [Zoom/Pan Options](https://foundryvtt.com/packages/zoom-pan-options) | 14 | Mouse and touchpad camera improvements. |
 | Optional | [Comprehend Languages](https://foundryvtt.com/packages/comprehend-languages) | 14 | Translate document text while preserving supported links and formatting; review provider privacy before sending content. |
+| Optional | [Polyglot](https://foundryvtt.com/packages/polyglot) | 14 | Language-dependent chat rendering. Confirm a working provider for the selected system; avoid duplicating native language workflows. |
+| Optional | [Simple Negotiation Tracker](https://foundryvtt.com/packages/simple-negotiation-tracker) | 14 | Manual tracking for social negotiations; does not replace system-specific rules or adjudication. |
 
 ## Campaign preparation and content
 
@@ -58,12 +65,15 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | Optional | [Simple Calendar Reborn](https://foundryvtt.com/packages/foundryvtt-simple-calendar-reborn) | 14 | Campaign dates and events; successor to Simple Calendar. Use one authoritative calendar. |
 | Optional | [Background Scaler](https://foundryvtt.com/packages/background-scaler) | 14 | Align a map's background with the grid. |
 | Conditional | [Monk's Active Tile Triggers](https://foundryvtt.com/packages/monks-active-tiles) | 14 | Scripted interactive tiles and traps; evaluate native Scene Regions first. |
+| Optional | [Calendaria](https://foundryvtt.com/packages/calendaria) | 14 | Calendar and weather workflow; use as an alternative to native calendar features or Simple Calendar Reborn, not alongside another calendar authority. |
+| Optional | [Moulinette](https://foundryvtt.com/packages/moulinette) | 14 | Media browsing and indexing, including local collections. Subscription content is separate; follow the asset guide for the simplified shared folders. |
+| Conditional | [Smart Icons](https://foundryvtt.com/packages/smart-icons) | 14 | Automated icon selection; publisher describes D&D5e and WFRP support. Verify PF2e support separately and review any automated changes before saving. |
 
 ## Exploration and tokens
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
-| Recommended | [Arms Reach](https://foundryvtt.com/packages/arms-reach) | 14 | Limit interaction distance for doors and other scene objects. |
+| Optional | [Arms Reach](https://foundryvtt.com/packages/arms-reach) | 14 | Limit interaction distance for doors and other scene objects when native interaction rules are insufficient. |
 | Optional | [Rideable](https://foundryvtt.com/packages/rideable) | 14 | Mounted characters and moving vehicles. |
 | Conditional | [Lock & Key](https://foundryvtt.com/packages/locknkey) | 14 | Keys, locks and door/loot interaction; test inventory integration in your system. |
 | Conditional | [Perceptive](https://foundryvtt.com/packages/perceptive) | 14 | Additional vision and door-peeking behavior; check native detection and scene levels. |
@@ -75,23 +85,25 @@ Start with the unmodified game system, then add dependencies and a small set of 
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
-| Recommended | [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details) | 14 | Turn cues and combat tracker enhancements; review overlap with the game system. |
+| Optional | [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details) | 14 | Turn cues and combat tracker enhancements; review overlap with the game system. |
 | Optional | [Monk's Bloodsplats](https://foundryvtt.com/packages/monks-bloodsplats) | 14 | Visual markings for defeated tokens. |
-| Conditional | [Monk's TokenBar](https://foundryvtt.com/packages/monks-tokenbar) | 14 | Party overview and roll requests; confirm the selected system's support. |
+| Conditional | [Monk's TokenBar](https://foundryvtt.com/packages/monks-tokenbar) | 14 | Party overview and roll requests. Confirm the selected system adapter and compare against native party/roll-request workflows. |
 | Optional | [Smart Target](https://foundryvtt.com/packages/smarttarget) | 14 | Alternative targeting shortcuts and indicators. |
 | Optional | [Manage Player Targets](https://foundryvtt.com/packages/manage-player-targets) | 14 | GM-assisted targeting for players. |
 | Optional | [Tactical Grid](https://foundryvtt.com/packages/aedifs-tactical-grid) | 14.363 | Distance and range overlays; check system-native ruler and targeting. |
 | Optional | [Carousel Combat Tracker](https://foundryvtt.com/packages/combat-tracker-dock) | 14 | Alternative initiative display; avoid competing tracker interfaces. |
-| Optional | [Visual Active Effects](https://foundryvtt.com/packages/visual-active-effects) | 14 | Display and inspect temporary token effects. |
+| Optional | [Visual Active Effects](https://foundryvtt.com/packages/visual-active-effects) | 14 | Display and inspect temporary token effects. Choose one effect display workflow and keep native rule processing. |
 | Conditional | [Damage Log](https://foundryvtt.com/packages/damage-log) | 14 | Track health changes and undo supported changes; test system HP and automation interactions. |
+| Conditional | [Health Estimate](https://foundryvtt.com/packages/healthEstimate) | 14 | Approximate token health indicators. Check the system's health/wounds semantics and avoid leaking GM-only information. |
+| Optional | [DFreds Effects Panel](https://foundryvtt.com/packages/dfreds-effects-panel) | 14 | Alternative effect display; choose this or another effect HUD, and do not assume it automates system rules. |
 
 ## Inventory and crafting
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
-| Conditional | [Item Piles](https://foundryvtt.com/packages/item-piles) | 14 | Loot containers, merchants and distribution. Confirm the correct system adapter and compatible version before installing. |
+| Conditional | [Item Piles](https://foundryvtt.com/packages/item-piles) | 14 | Loot containers, merchants and distribution. Install only with the correct D&D5e or WFRP system adapter where required; PF2e native loot/merchant actors are the starting point. Verify exact system support. |
 | Conditional | [Item Delete Check](https://foundryvtt.com/packages/item-delete-check) | 14 | Warn before inventory deletion; confirm supported document/system behavior. |
-| Conditional | [Beaver's Crafting Module](https://foundryvtt.com/packages/beavers-crafting) | 14 | Recipe and downtime automation; use only with the appropriate system integration. |
+| Conditional | [Beaver's Crafting Module](https://foundryvtt.com/packages/beavers-crafting) | 14 | Publisher test matrix dated 2026-12-22 lists 5.5.0 with Beaver's System Interface 2.7.1 on core 14.371 with D&D5e 6.1.2 and WFRP4e 10.2.1. The listed PF2e test is 7.12.2 on core 13.351; hold for PF2e 8.7.2 pending a current test. |
 
 ## Visual effects and audio
 
@@ -104,6 +116,8 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | Optional | [Tile Scroll](https://foundryvtt.com/packages/tile-scroll) | 14 | Animate scrolling or rotating tile textures. |
 | Optional | [Monk's Sound Enhancements](https://foundryvtt.com/packages/monks-sound-enhancements) | 14 | Playlist and sound workflow improvements. |
 | Optional | [Media Optimizer](https://foundryvtt.com/packages/media-optimizer) | 14 | Optional paid conversion tool for uploaded media; retain originals before processing. |
+| Optional | [Playlist Importer](https://foundryvtt.com/packages/playlist_import) | 14 | Import local audio folders into playlists; v14.0.2 is a selected release snapshot. Check paths and permissions before importing. |
+| Optional | [Soundbrett](https://foundryvtt.com/packages/soundbrett) | 14 | Soundboard for scene audio and effects, including a WFRP theme; optional alternative to other audio-control workflows. |
 
 ## Migration notes - not part of the recommended v14 stack
 

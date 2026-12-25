@@ -9,6 +9,7 @@ These practical, release-oriented guides complement the source-project archive b
 - [Shared v14 modules](docs/FVTT-V14-MODULES-SHARED.md) - libraries, general utilities, combat, scenes, media and migration notes.
 - [D&D 5e v14 modules](docs/FVTT-V14-MODULES-DND5E.md) - system-specific quality of life, automation and content.
 - [Pathfinder 2e v14 modules](docs/FVTT-V14-MODULES-PF2E.md) - system-specific utilities, automation and adventure content.
+- [Warhammer Fantasy Roleplay 4e v14 modules](docs/FVTT-V14-MODULES-WFRP4E.md) - licensed 4e content, campaign volumes, system utilities and migration notes.
 - [Asset management guidelines](docs/FVTT-ASSET-GUIDELINES.md) - English, text-only media organization, optimization, tools and Git workflow.
 
 ## Reference templates
