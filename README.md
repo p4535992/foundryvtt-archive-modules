@@ -13,6 +13,17 @@ These practical, release-oriented guides complement the source-project archive b
 - [Black Flag / Tales of the Valiant v14 modules](docs/FVTT-V14-MODULES-BLACK-FLAG.md) - system-specific combat, party management, loot and licensed content.
 - [Asset management guidelines](docs/FVTT-ASSET-GUIDELINES.md) - English, text-only media organization, optimization, tools and Git workflow.
 
+## Minimal operational profiles (v14)
+
+These are compact starting selections for actual play, excluding purely animated and cosmetic add-ons. The complete catalogs above remain available and unchanged. Counts exclude game systems, additional mandatory dependencies, optional modules, preparation tools and premium content.
+
+| System | Minimal profile | Selected packages |
+| --- | --- | ---: |
+| D&D 5e | [Minimal module profile](docs/FVTT-V14-MINIMAL-DND5E.md) | 8 |
+| Pathfinder 2e | [Minimal module profile](docs/FVTT-V14-MINIMAL-PF2E.md) | 6 |
+| Warhammer Fantasy Roleplay 4e | [Minimal module profile](docs/FVTT-V14-MINIMAL-WFRP4E.md) | 2 |
+| Black Flag / Tales of the Valiant | [Minimal module profile](docs/FVTT-V14-MINIMAL-BLACK-FLAG.md) | 3 |
+
 ## Reference templates
 
 | Template | Use case | Verified Foundry version |
