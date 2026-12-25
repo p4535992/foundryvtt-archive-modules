@@ -1,6 +1,15 @@
 # Foundry VTT Modules and Templates
 
-A catalog of [p4535992](https://github.com/p4535992)’s public projects for Foundry Virtual Tabletop. Last updated December 24, 2026.
+A catalog of [p4535992](https://github.com/p4535992)’s public projects for Foundry Virtual Tabletop. Last updated December 25, 2026.
+
+## Campaign module catalogs and asset guidelines (v14)
+
+These practical, release-oriented guides complement the source-project archive below. Package compatibility is based on publisher declarations, not a runtime certification.
+
+- [Shared v14 modules](docs/FVTT-V14-MODULES-SHARED.md) - libraries, general utilities, combat, scenes, media and migration notes.
+- [D&D 5e v14 modules](docs/FVTT-V14-MODULES-DND5E.md) - system-specific quality of life, automation and content.
+- [Pathfinder 2e v14 modules](docs/FVTT-V14-MODULES-PF2E.md) - system-specific utilities, automation and adventure content.
+- [Asset management guidelines](docs/FVTT-ASSET-GUIDELINES.md) - English, text-only media organization, optimization, tools and Git workflow.
 
 ## Reference templates
 
@@ -184,7 +193,7 @@ These repositories cover game systems, assets, macros, and server tools. They ha
 | [Masel’s FoundryVTT Macros](https://github.com/p4535992/foundryvtt-macros-masels-foundryvtt-macros) | Collection of D&D 5e macros. |
 | [Spirit](https://github.com/p4535992/foundryvtt-discord-bot-spirit-public) | Discord bot for Foundry VTT. |
 | [The Witcher TRPG](https://github.com/p4535992/foundryvtt-system-the-witche-trpg) | Game system for The Witcher TRPG, verified for [v11](https://github.com/p4535992/foundryvtt-system-the-witche-trpg/blob/main/system.json). |
-| [Update Image Macro](https://github.com/p4535992/foundryvtt-update-image-macro) | Macro for updating images from 5etools. |
+| [Update Image Macro](https://github.com/p4535992/foundryvtt-update-image-macro) | Macro for updating images. |
 
 ## Archived public modules
 

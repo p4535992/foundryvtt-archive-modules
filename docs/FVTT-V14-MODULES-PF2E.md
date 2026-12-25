@@ -1,0 +1,99 @@
+# Foundry VTT v14 - Pathfinder 2e modules
+
+Last reviewed: 2026-12-25.
+
+Target reference stack: Foundry VTT **14.371** with [Pathfinder Second Edition (pf2e)](https://foundryvtt.com/packages/pf2e) **8.7.2**. The system's official package listing declares 14.371 as the minimum and verified core build for that release. This is a review baseline, not a tested or pinned installation.
+
+This page contains 18 PF2e-specific package entries. Start with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md) and enable only the system additions you need. For D&D5e, use the [separate D&D catalog](FVTT-V14-MODULES-DND5E.md).
+
+## How to read this catalog
+
+- **Recommended:** useful starting point, not a mandatory dependency.
+- **Optional:** add only if your table needs the feature.
+- **Dependency:** install when required by a selected module.
+- **Conditional:** enable only after checking system support, dependencies, and overlapping features.
+- **Content:** install for the relevant adventure or library, with the appropriate license.
+
+The **Core verified** column records the publisher-declared Foundry version visible on the linked official package page when reviewed. It is not the module's own version and is not an independent runtime test. A higher verified build or an open-ended compatibility range does not guarantee support on every v14 build. Open the package page and select a release whose manifest explicitly permits your exact Foundry and game-system versions. Follow the published dependency relationships rather than treating this list as a lockfile. No settings exports are included.
+
+## Recommended profiles
+
+**Lean/native:** the PF2e system already implements many rules and automation features. Begin with Workbench, Toolbelt, Dailies and Modifiers Matter if their current features suit your table. Add PF2e HUD only if a separate action interface is useful.
+
+**Extended automation:** add PF2e Automations, PF2e Macros and other specific utilities only after checking for overlap with native rule elements, party/exploration tools, Workbench and Toolbelt. Use a single animation workflow. Treat adventures, map packs and companion content as optional additions rather than dependencies.
+
+## Core quality of life
+
+| Priority | Module / official package | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- |
+| Recommended | [PF2e Workbench](https://foundryvtt.com/packages/xdy-pf2e-workbench) | 14.365 | Quality-of-life utilities for PF2e; check which features are now native. |
+| Recommended | [PF2e Toolbelt](https://foundryvtt.com/packages/pf2e-toolbelt) | 14.371 | Consolidated system utilities, including successors to several retired standalone packages. |
+| Recommended | [PF2e Dailies](https://foundryvtt.com/packages/pf2e-dailies) | 14.371 | Handle daily preparation routines. |
+| Recommended | [PF2e Modifiers Matter](https://foundryvtt.com/packages/pf2e-modifiers-matter) | 14 | Highlight modifiers that change check outcomes. |
+| Optional | [PF2e HUD](https://foundryvtt.com/packages/pf2e-hud) | 14.370 | Fast access to actor actions and information; replaces the unsupported old interactive tooltip in this profile. |
+| Optional | [PF2e Dorako UI](https://foundryvtt.com/packages/pf2e-dorako-ui) | 14 | Interface theme; test together with HUDs and other visual modifications. |
+
+## Combat and rules
+
+| Priority | Module / official package | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- |
+| Conditional | [PF2e Automations](https://foundryvtt.com/packages/pf2e-automations) | 14.360 | Additional action, feat and spell automation; successor to Action Support. Test overlaps with core and Workbench. |
+| Optional | [PF2e Macros](https://foundryvtt.com/packages/pf2e-macros) | 14.361 | Macros for complex actions and exploration; another successor to Action Support. |
+| Optional | [PF2e Utility Buttons](https://foundryvtt.com/packages/pf2e-flatcheck-helper) | 14 | Flat checks, delay and other utility controls. |
+| Optional | [PF2e Hands Management (Reminder)](https://foundryvtt.com/packages/pf2e-notification) | 14.360 | Reminders about occupied hands. |
+| Optional | [PF2e Ranged Combat](https://foundryvtt.com/packages/pf2e-ranged-combat) | 14 | Additional ranged weapon and reload automation; verify against current system mechanics. |
+| Optional | [PF2e Extempore Effects](https://foundryvtt.com/packages/pf2e-extempore-effects) | 14 | Create temporary effects from chat items for cases not automated by the system. |
+
+## GM preparation
+
+| Priority | Module / official package | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- |
+| Recommended | [PF2e See Simple Scale Statistics](https://foundryvtt.com/packages/pf2e-see-simple-scale-statistics) | 14 | Compare NPC statistics against creature-building benchmarks. |
+| Optional | [PF2e Companion Compendia](https://foundryvtt.com/packages/pf2e-animal-companions) | 14 | Build animal and construct companions and summoner eidolons. |
+| Optional | [Kris's Compendium of Trade Goods - PF2e](https://foundryvtt.com/packages/kctg-2e) | 14.363 | System-specific trade goods; successor to the discontinued common package. |
+
+## Animations
+
+| Priority | Module / official package | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- |
+| Conditional | [PF2e Animation Macros](https://foundryvtt.com/packages/pf2e-jb2a-macros) | 14 | PF2e animations; check asset/Sequencer dependencies and avoid duplicate playback. |
+
+## Adventure-specific content
+
+| Priority | Module / official package | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- |
+| Content | [PF2e - Kingdom Building, Camping & Weather](https://foundryvtt.com/packages/pf2e-kingmaker-tools) | 14 | Kingmaker campaign utilities; install only when relevant. |
+| Content | [Pathfinder - Kingmaker Map Remake (Unofficial)](https://foundryvtt.com/packages/pf2e-kingmaker-map-remake) | 14 | Kingmaker map collection; review its license and use only for the relevant campaign. |
+
+## Migration notes - not active recommendations
+
+| Historical package | Evidence / last verified | v14 action |
+| --- | --- | --- |
+| [PF2e Action Support](https://foundryvtt.com/packages/pf2e-action-support) | 11; explicitly superseded | Use [PF2e Automations](https://foundryvtt.com/packages/pf2e-automations) and/or [PF2e Macros](https://foundryvtt.com/packages/pf2e-macros). |
+| [PF2e Effect Description](https://foundryvtt.com/packages/pf2e-effect-description) | 11; retired | Use the maintained [PF2e Toolbelt](https://foundryvtt.com/packages/pf2e-toolbelt). |
+| [PF2e Giveth](https://foundryvtt.com/packages/pf2e-giveth) | 11; retired | Use Toolbelt. |
+| [PF2e Automatic Rune Progression](https://foundryvtt.com/packages/pf2e-arp) | 11; retired | Use Toolbelt and confirm interaction with native variant rules. |
+| [PF2e Interactive Token Tooltip](https://foundryvtt.com/packages/pf2e-token-hud) | 12.327; unmaintained | Evaluate [PF2e HUD](https://foundryvtt.com/packages/pf2e-hud). |
+| [Token Action HUD Pathfinder 2](https://foundryvtt.com/packages/token-action-hud-pf2e) | 13.345; max 13.999 | Do not install the older system adapter just because its core library has a newer release; use PF2e HUD instead. |
+| [PF2e Exploration Activities](https://foundryvtt.com/packages/pf2e-exploration-activities) | 10 | Review the native party/exploration tools and current PF2e Macros. |
+| [PF2e Exploration Effects](https://foundryvtt.com/packages/pf2e-exploration-effects) | Older package documents v11 | Hold pending a current v14 verification; review system effects. |
+| [PF2e Token Markers](https://foundryvtt.com/packages/pf2e-color-effects) | 11 | Hold; evaluate native effect markers. |
+| [PF2e Target Damage](https://foundryvtt.com/packages/pf2e-target-damage) | 11 | Hold; use current native damage workflow first. |
+| [PF2e Staves](https://foundryvtt.com/packages/pf2e-staves) | 10 | Review Dailies and native staff support before enabling old scripts. |
+| [Pathfinder 2e Bardic Inspiration](https://foundryvtt.com/packages/pf2e-bardic-inspiration) | 11.315 | Hold; use current remaster actions and effects. |
+| [PF2e Magaambya](https://foundryvtt.com/packages/pf2e-magaambya) | 11 | Hold pending an updated campaign package. |
+| [PF2e Heroic Crafting Automation](https://foundryvtt.com/packages/pf2e-heroic-crafting-automation) | 13 | Hold; verify both the supplement and automation releases. |
+| [PF2e Darth & Drow's Brewery](https://foundryvtt.com/packages/pf2e-darth-and-drow) | 11 | Hold; review current homebrew compatibility. |
+| [Kris's Compendium of Trade Goods (common)](https://foundryvtt.com/packages/kctg-common) | 12.324; discontinued | Use the separate PF2e edition. |
+
+The previous inventory also listed drag-ruler integrations, variant rules, localized packages and additional adventure/map packs. These are not treated as v14-ready without a checked current release; evaluate the native ruler and current system options first. This is not a blanket claim that unlisted packages are abandoned.
+
+## System-specific smoke tests
+
+- Test PC and NPC sheets, strikes, degrees of success, damage application, saves and persistent damage.
+- Test daily preparation, spell resources, hands, ammunition, exploration activity and party visibility.
+- Test status/circumstance modifiers, rule elements, temporary effects and companion creation.
+- Verify that native automation and added utilities do not apply the same effect or damage twice.
+- Import a map or adventure into a separate test world, checking journal links and levels.
+
+See the [shared catalog](FVTT-V14-MODULES-SHARED.md) for the general validation procedure and the [asset guidelines](FVTT-ASSET-GUIDELINES.md) for media preparation.
