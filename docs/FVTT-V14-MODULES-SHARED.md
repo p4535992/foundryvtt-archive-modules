@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-12-25.
 
-This is the shared part of the rebuilt campaign module catalog. It contains 58 operational packages with a published v14 verification declaration, plus a separate shortlist of preferred tools awaiting v14 validation. Use it with **[D&D5e](FVTT-V14-MODULES-DND5E.md)**, **[Pathfinder 2e](FVTT-V14-MODULES-PF2E.md)** or **[Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md)**. The baseline is [Foundry VTT 14.371](https://foundryvtt.com/releases/14.371). System-sensitive utilities are conditional, not a claim that every feature works identically on both systems.
+This is the shared part of the rebuilt campaign module catalog. It contains 58 operational packages with a published v14 verification declaration, plus a separate shortlist of preferred tools awaiting v14 validation. Use it with **[D&D5e](FVTT-V14-MODULES-DND5E.md)**, **[Pathfinder 2e](FVTT-V14-MODULES-PF2E.md)**, **[Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md)** or **[Black Flag Roleplaying](FVTT-V14-MODULES-BLACK-FLAG.md)**. The baseline is [Foundry VTT 14.371](https://foundryvtt.com/releases/14.371). System-sensitive utilities are conditional, not a claim that every feature works identically on both systems.
 
 [Repository catalog](../README.md) | [Asset guidelines](FVTT-ASSET-GUIDELINES.md)
 
@@ -28,7 +28,7 @@ The **Core verified** column records the publisher-declared Foundry version visi
 
 Start with the unmodified game system, then add dependencies and a small set of quality-of-life modules (Ownership Viewer, Cautious Gamemaster's Pack, Safety Tools). Add preparation tools when needed. Add combat, inventory, and audiovisual automation in separate batches, testing as a GM and a player. Avoid installing multiple modules that modify the same hook, roll, vision rule, calendar, tracker or interface.
 
-**Choose one workflow per feature:** native calendar or one calendar extension; native effects or one display extension; native combat tracker or one tracker replacement; native token artwork selection or one indexing workflow. Add system-specific rules automation only from the appropriate system catalog. In particular, do not install the D&D5e automation stack in PF2e or WFRP4e. Avoid treating the shared catalog as an enable-all preset.
+**Choose one workflow per feature:** native calendar or one calendar extension; native effects or one display extension; native combat tracker or one tracker replacement; native token artwork selection or one indexing workflow. Add system-specific rules automation only from the appropriate system catalog. In particular, do not install the D&D5e automation stack in PF2e, WFRP4e or Black Flag. Avoid treating the shared catalog as an enable-all preset. For Black Flag, prefer its native activity and damage workflows, its system-specific Token Bar and one Item Piles integration if needed. The shared catalog does not establish support for all Black Flag adapters; consult the dedicated system catalog.
 
 ## Libraries and foundations
 
@@ -141,7 +141,7 @@ Reviewed against [Aedif's public repositories](https://github.com/Aedif?tab=repo
 
 | Priority for re-evaluation | Module / official package | Source repository | Release / core verified | Purpose and decision |
 | --- | --- | --- | --- | --- |
-| First choice | [Token Variant Art](https://foundryvtt.com/packages/token-variants) | [Aedif/TokenVariants](https://github.com/Aedif/TokenVariants) | 6.1.3 / 13 | Preferred artwork-management module across D&D5e, PF2e and WFRP4e, pending a supported v14 release or a successful controlled runtime evaluation. Supports fuzzy file search, separate actor portraits/prototype tokens, wildcards, image mappings, and batch mapping of Actor, Item, Cards, Macro and RollTable compendiums. Requires libWrapper. |
+| First choice | [Token Variant Art](https://foundryvtt.com/packages/token-variants) | [Aedif/TokenVariants](https://github.com/Aedif/TokenVariants) | 6.1.3 / 13 | Preferred artwork-management module across D&D5e, PF2e, WFRP4e and Black Flag, pending a supported v14 release or a successful controlled runtime evaluation. Supports fuzzy file search, separate actor portraits/prototype tokens, wildcards, image mappings, and batch mapping of Actor, Item, Cards, Macro and RollTable compendiums. Requires libWrapper. |
 | High | [Sound of Token](https://foundryvtt.com/packages/aedifs-token-sounds) | [Aedif/token-sounds](https://github.com/Aedif/token-sounds) | 3.0.0 / 13 | Positional sounds attached to moving tokens, useful for creatures, NPCs and vehicles. Requires libWrapper. Validate audio, movement, scene levels and GM/player behavior before enabling. |
 | Medium | [Aedif's Compendium Search](https://foundryvtt.com/packages/aedifs-compendium-search) | [Aedif/compendium-search](https://github.com/Aedif/compendium-search) | 2.0.0 / 13 | Search pack contents from the sidebar; only consider if native v14 search is insufficient for the campaign. |
 | Medium | [Snap Me Maybe](https://foundryvtt.com/packages/aedifs-snap-me-maybe) | [Aedif/snap-me-maybe](https://github.com/Aedif/snap-me-maybe) | 2.0.0 / 13 | Snaps tokens against one another on gridless scenes. Useful only for gridless campaigns; check native movement and collision behavior first. |

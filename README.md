@@ -10,6 +10,7 @@ These practical, release-oriented guides complement the source-project archive b
 - [D&D 5e v14 modules](docs/FVTT-V14-MODULES-DND5E.md) - system-specific quality of life, automation and content.
 - [Pathfinder 2e v14 modules](docs/FVTT-V14-MODULES-PF2E.md) - system-specific utilities, automation and adventure content.
 - [Warhammer Fantasy Roleplay 4e v14 modules](docs/FVTT-V14-MODULES-WFRP4E.md) - licensed 4e content, campaign volumes, system utilities and migration notes.
+- [Black Flag / Tales of the Valiant v14 modules](docs/FVTT-V14-MODULES-BLACK-FLAG.md) - system-specific combat, party management, loot and licensed content.
 - [Asset management guidelines](docs/FVTT-ASSET-GUIDELINES.md) - English, text-only media organization, optimization, tools and Git workflow.
 
 ## Reference templates

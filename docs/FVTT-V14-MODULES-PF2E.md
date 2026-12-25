@@ -4,7 +4,7 @@ Last reviewed: 2026-12-25.
 
 Target reference stack: Foundry VTT **14.371** with [Pathfinder Second Edition (pf2e)](https://foundryvtt.com/packages/pf2e) **8.7.2**. The system's official package listing declares 14.371 as the minimum and verified core build for that release. This is a review baseline, not a tested or pinned installation.
 
-This page contains 23 PF2e-specific non-premium entries, plus 5 premium packages. Start with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md) and enable only the system additions you need. Other systems have separate [D&D5e](FVTT-V14-MODULES-DND5E.md) and [Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md) catalogs.
+This page contains 23 PF2e-specific non-premium entries, plus 5 premium packages. Start with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md) and enable only the system additions you need. Other systems have separate [D&D5e](FVTT-V14-MODULES-DND5E.md) and [Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md) catalogs. See also the [Black Flag Roleplaying](FVTT-V14-MODULES-BLACK-FLAG.md) catalog.
 
 ## How to read this catalog
 

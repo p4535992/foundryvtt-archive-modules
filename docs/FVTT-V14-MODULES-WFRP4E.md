@@ -4,7 +4,7 @@ Last reviewed: 2026-12-25.
 
 Target reference stack: [Foundry VTT 14.371](https://foundryvtt.com/releases/14.371) with [Warhammer Fantasy Roleplay (wfrp4e)](https://foundryvtt.com/packages/wfrp4e) **10.2.1**. The current system listing covers 4th / 5th Edition; this catalog is for a **4th Edition campaign** only. Do not assume compatibility of fifth-edition rules, The Old World or other Warhammer game systems. This is a review baseline, not a tested or pinned installation.
 
-This page contains 9 operational and homebrew entries, plus 16 separate premium content packages. Begin with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md), then install only the content and tools needed for the campaign. See also [D&D5e](FVTT-V14-MODULES-DND5E.md), [PF2e](FVTT-V14-MODULES-PF2E.md) and [asset guidelines](FVTT-ASSET-GUIDELINES.md).
+This page contains 9 operational and homebrew entries, plus 16 separate premium content packages. Begin with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md), then install only the content and tools needed for the campaign. See also [D&D5e](FVTT-V14-MODULES-DND5E.md), [PF2e](FVTT-V14-MODULES-PF2E.md) and [asset guidelines](FVTT-ASSET-GUIDELINES.md). See also the [Black Flag Roleplaying](FVTT-V14-MODULES-BLACK-FLAG.md) catalog.
 
 ## How to read this catalog
 

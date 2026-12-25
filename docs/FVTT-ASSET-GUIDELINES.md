@@ -4,7 +4,7 @@ Updated for Foundry VTT v14 on 2026-12-25.
 
 A practical, text-only English adaptation of the earlier campaign asset guide, for GMs, players and content creators. The goal is to make assets easy to find, portable between worlds, safe to share, and fast to load on ordinary computers and internet connections.
 
-[Shared v14 modules](FVTT-V14-MODULES-SHARED.md) | [D&D5e modules](FVTT-V14-MODULES-DND5E.md) | [PF2e modules](FVTT-V14-MODULES-PF2E.md) | [WFRP4e modules](FVTT-V14-MODULES-WFRP4E.md) | [Repository catalog](../README.md)
+[Shared v14 modules](FVTT-V14-MODULES-SHARED.md) | [D&D5e modules](FVTT-V14-MODULES-DND5E.md) | [PF2e modules](FVTT-V14-MODULES-PF2E.md) | [WFRP4e modules](FVTT-V14-MODULES-WFRP4E.md) | [Black Flag modules](FVTT-V14-MODULES-BLACK-FLAG.md) | [Repository catalog](../README.md)
 
 ## 1. Preparing a campaign
 
