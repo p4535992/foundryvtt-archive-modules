@@ -32,7 +32,7 @@ The **Core verified** column records the publisher-declared Foundry version visi
 | Recommended | [PF2e Toolbelt](https://foundryvtt.com/packages/pf2e-toolbelt) | 14.371 | Version 3.62.2 is a selected snapshot. Consolidated utilities, including successors to several retired standalone packages; enable only the needed features. |
 | Recommended | [PF2e Dailies](https://foundryvtt.com/packages/pf2e-dailies) | 14.371 | Version 4.24.1 is a selected snapshot. Daily preparations and supported resource routines; verify the actor's options. |
 | Recommended | [PF2e Modifiers Matter](https://foundryvtt.com/packages/pf2e-modifiers-matter) | 14 | Highlight modifiers that change check outcomes. |
-| Optional | [PF2e HUD](https://foundryvtt.com/packages/pf2e-hud) | 14.370 | Version 2.57.1 is a selected snapshot. Actor actions and information; choose this over legacy HUD adapters unless another compatible interface is required. |
+| Optional | [PF2e HUD](https://foundryvtt.com/packages/pf2e-hud) | 14.370 | Version 2.57.1 is a selected snapshot. Actor action controls; choose this over legacy HUD adapters unless another compatible interface is required. For passive token information prefer Sephral's Token Tooltips from the shared catalog; disable overlapping HUD displays. |
 | Optional | [PF2e Dorako UI](https://foundryvtt.com/packages/pf2e-dorako-ui) | 14 | Interface theme; test together with HUDs and other visual modifications. |
 
 ## Combat and rules
@@ -88,7 +88,7 @@ The **Core verified** column records the publisher-declared Foundry version visi
 | [PF2e Effect Description](https://foundryvtt.com/packages/pf2e-effect-description) | 11; retired | Use the maintained [PF2e Toolbelt](https://foundryvtt.com/packages/pf2e-toolbelt). |
 | [PF2e Giveth](https://foundryvtt.com/packages/pf2e-giveth) | 11; retired | Use Toolbelt. |
 | [PF2e Automatic Rune Progression](https://foundryvtt.com/packages/pf2e-arp) | 11; retired | Use Toolbelt and confirm interaction with native variant rules. |
-| [PF2e Interactive Token Tooltip](https://foundryvtt.com/packages/pf2e-token-hud) | 12.327; unmaintained | Evaluate [PF2e HUD](https://foundryvtt.com/packages/pf2e-hud). |
+| [PF2e Interactive Token Tooltip](https://foundryvtt.com/packages/pf2e-token-hud) | 12.327; unmaintained | Prefer [Sephral's Token Tooltips](https://foundryvtt.com/packages/sephrals-token-tooltips) for passive hover information; use PF2e HUD only for distinct action controls. Avoid overlapping displays. |
 | [Token Action HUD Pathfinder 2](https://foundryvtt.com/packages/token-action-hud-pf2e) | 13.345; max 13.999 | Do not install the older system adapter just because its core library has a newer release; use PF2e HUD instead. |
 | [PF2e Exploration Activities](https://foundryvtt.com/packages/pf2e-exploration-activities) | 10 | Review the native party/exploration tools and current PF2e Macros. |
 | [PF2e Exploration Effects](https://foundryvtt.com/packages/pf2e-exploration-effects) | Older package documents v11 | Hold pending a current v14 verification; review system effects. |

@@ -94,7 +94,7 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | Optional | [Carousel Combat Tracker](https://foundryvtt.com/packages/combat-tracker-dock) | 14 | Alternative initiative display; avoid competing tracker interfaces. |
 | Optional | [Visual Active Effects](https://foundryvtt.com/packages/visual-active-effects) | 14 | Display and inspect temporary token effects. Choose one effect display workflow and keep native rule processing. |
 | Conditional | [Damage Log](https://foundryvtt.com/packages/damage-log) | 14 | Track health changes and undo supported changes; test system HP and automation interactions. |
-| Conditional | [Health Estimate](https://foundryvtt.com/packages/healthEstimate) | 14 | Approximate token health indicators. Check the system's health/wounds semantics and avoid leaking GM-only information. |
+| Recommended | [Sephral's Token Tooltips](https://foundryvtt.com/packages/sephrals-token-tooltips) | 14.371 | Release 1.0.14. Consolidates health estimates, hover information, defenses, movement and conditions, with per-field audience rules and visibility preview. Prefer this over separate Health Estimate and tooltip modules. D&D5e and PF2e have dedicated presets; WFRP4e uses generic/custom fields and needs runtime validation. [Source](https://github.com/Sephral/sephrals-token-tooltips); source includes automated tests for visibility, fields, formatting, presets and hit chance. Tests were inspected, not run. |
 | Optional | [DFreds Effects Panel](https://foundryvtt.com/packages/dfreds-effects-panel) | 14 | Alternative effect display; choose this or another effect HUD, and do not assume it automates system rules. |
 
 ## Inventory and crafting
@@ -142,12 +142,19 @@ Use the asset guide's `images/shared/actors/`, `images/shared/tokens/` and `imag
 
 Other repositories under Aedif's account include forks and non-Foundry projects. Do not add old forks of Active-Auras, Token Attacher, Select Tool Everywhere, Tokenizer, SmallTime or Monk's Active Tile Triggers as new packages merely because they appear under that account. Use the actual maintained upstream package and its current compatibility; the existing shared catalog already lists Monk's Active Tile Triggers.
 
+## Token information and visibility policy
+
+Use Sephral's Token Tooltips as the single passive token-information workflow. Do not enable Health Estimate, legacy token tooltip packages or a second hover-information overlay by default. An action HUD is a separate workflow; keep it only if it provides distinct controls for rolls and actions. Disable overlapping passive panels.
+
+The module's audience and disposition controls are useful for displaying descriptive enemy health instead of exact HP. Before using it in a live world, verify hidden tokens, exact enemy HP, defenses, status effects, party information and custom fields from a non-GM browser. Do not treat client-side visibility as a security boundary: data already delivered to a browser may be inspectable. Leave hit-chance, distance and cover estimates disabled until their system-specific behavior and information disclosure have been checked. The publisher declares generic system support, not a dedicated WFRP4e preset. No settings exports are provided.
+
 ## Migration notes - not part of the recommended v14 stack
 
 The following packages from the historical list have older verification declarations or explicit retirement notices. They are not counted above. Do not copy their previous settings or force-enable them. Absence of a v14 declaration is not by itself proof that a package cannot work.
 
 | Historical package | Evidence / last verified | v14 action |
 | --- | --- | --- |
+| [Health Estimate](https://foundryvtt.com/packages/healthEstimate) | 14; intentionally removed from the active stack | Prefer Sephral's Token Tooltips to consolidate passive health and token information. |
 | [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) | 12 | Prefer [Simple Calendar Reborn](https://foundryvtt.com/packages/foundryvtt-simple-calendar-reborn); back up old calendar data and test migration. |
 | [Wall Height](https://foundryvtt.com/packages/wall-height) | 13; explicitly discontinued | Use [native Scene Levels](https://foundryvtt.com/releases/14.359); validate imported walls and elevations. |
 | [Quick Grid Align](https://foundryvtt.com/packages/quick-grid-align) | 11; discontinued | Use [Background Scaler](https://foundryvtt.com/packages/background-scaler) or the native scene grid tools. |
