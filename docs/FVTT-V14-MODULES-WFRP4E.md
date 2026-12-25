@@ -20,6 +20,8 @@ Selection prioritizes useful session workflows, maintainability, explicit integr
 
 The **Core verified** column records the publisher-declared Foundry version visible on the linked official package page when reviewed. It is not the module's own version and is not an independent runtime test. A higher verified build or an open-ended compatibility range does not guarantee support on every v14 build. Open the package page and select a release whose manifest explicitly permits your exact Foundry and game-system versions. Follow the published dependency relationships rather than treating this list as a lockfile. No settings exports are included.
 
+**Source repository:** links point to the associated public Git project when identified (GitHub, GitLab, Gitea or Forgejo), preferring the package's published source over historical forks. Older entries may link to the historical project. A public repository is not proof of an open-source license: check the repository's license and any separate content or commercial restrictions. `Not confirmed` means that no reliable Git link was established in this review. Premium tables retain the official distribution links.
+
 **Review scope:** official package listings for the selected entries were reviewed against the current v14 ecosystem on 2026-12-25. Registry verification values are reproduced as displayed; individual release records may lag, and a system shown as supported is not proof of testing with its latest release. Release numbers in notes are selected snapshots, not a fully resolved dependency set. Migration tables retain historical evidence where a package has not been re-reviewed. Treat every conditional entry as a candidate for a cloned-world test, not a certified combination.
 
 ## Recommended profiles
@@ -63,34 +65,34 @@ Use the official adventure import workflow for the volumes you own; do not assum
 
 ## System utilities and GM preparation
 
-| Priority | Module / official package | Core verified | Purpose and compatibility notes |
-| --- | --- | --- | --- |
-| Optional | [WFRP4e Generators](https://foundryvtt.com/packages/wfrp4e-generators) | 14 | Version 2.2.0 is a selected snapshot; random generation for GM preparation. |
-| Conditional | [WFRP4e Pursuits](https://foundryvtt.com/packages/wfrp4e-pursuits) | 14 | Simple/complex pursuit workflow in chat; complex pursuits require Up in Arms. Verify chosen chase rules. |
-| Conditional | [WFRP4e Night Vision](https://foundryvtt.com/packages/wfrp4e-night-vision) | 14 | Night vision extension; start with native traits and detection, and check interaction with other vision modules. |
-| Dependency | [Item Piles - Warhammer adapter](https://foundryvtt.com/packages/item-piles-warhammer) | 14 | WFRP currency and items adapter for Item Piles. Install only when the shared Item Piles workflow is explicitly chosen. |
-| Optional | [Enemy Forge (WFRP4e NPC Templates)](https://foundryvtt.com/packages/wfrp4e-npc-templates) | 14 | Version 0.9.1 is a selected snapshot; publisher specifies WFRP 10+ and core v14. Source has validation, lint and tests; runtime not tested here. Full skill, talent and item content requires the licensed core module. |
-| Optional | [Warhammer Battle HUD](https://foundryvtt.com/packages/warhammer-battle-hud) | 14 | Preferred candidate for a combat HUD; source has system adapters and automated tests, not run here. Choose one HUD and compare opposed tests, Advantage and native roll cards. |
-| Alternative | [Token Action HUD WFRP4e](https://foundryvtt.com/packages/token-action-hud-wfrp4e) | 14.360 | Version 3.3.0 is a selected snapshot; requires compatible Token Action HUD Core. Check optional Up in Arms integration and avoid a second HUD. |
+| Priority | Module / official package | Source repository | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- | --- |
+| Optional | [WFRP4e Generators](https://foundryvtt.com/packages/wfrp4e-generators) | [Dentatum/wfrp4-generators](https://github.com/Dentatum/wfrp4-generators) | 14 | Version 2.2.0 is a selected snapshot; random generation for GM preparation. |
+| Conditional | [WFRP4e Pursuits](https://foundryvtt.com/packages/wfrp4e-pursuits) | [Tiamanti/WFRP4e-Pursuits](https://github.com/Tiamanti/WFRP4e-Pursuits) | 14 | Simple/complex pursuit workflow in chat; complex pursuits require Up in Arms. Verify chosen chase rules. |
+| Conditional | [WFRP4e Night Vision](https://foundryvtt.com/packages/wfrp4e-night-vision) | [TheFirst05/fvtt-wfrp4e-night-vision](https://github.com/TheFirst05/fvtt-wfrp4e-night-vision) | 14 | Night vision extension; start with native traits and detection, and check interaction with other vision modules. |
+| Dependency | [Item Piles - Warhammer adapter](https://foundryvtt.com/packages/item-piles-warhammer) | [TomWa-Foundry-VTT-Workshop/item-piles-warhammer](https://github.com/TomWa-Foundry-VTT-Workshop/item-piles-warhammer) | 14 | WFRP currency and items adapter for Item Piles. Install only when the shared Item Piles workflow is explicitly chosen. |
+| Optional | [Enemy Forge (WFRP4e NPC Templates)](https://foundryvtt.com/packages/wfrp4e-npc-templates) | [TomWa-Foundry-VTT-Workshop/wfrp4e-npc-templates](https://github.com/TomWa-Foundry-VTT-Workshop/wfrp4e-npc-templates) | 14 | Version 0.9.1 is a selected snapshot; publisher specifies WFRP 10+ and core v14. Source has validation, lint and tests; runtime not tested here. Full skill, talent and item content requires the licensed core module. |
+| Optional | [Warhammer Battle HUD](https://foundryvtt.com/packages/warhammer-battle-hud) | [TomWa-Foundry-VTT-Workshop/warhammer-battle-hud](https://github.com/TomWa-Foundry-VTT-Workshop/warhammer-battle-hud) | 14 | Preferred candidate for a combat HUD; source has system adapters and automated tests, not run here. Choose one HUD and compare opposed tests, Advantage and native roll cards. |
+| Alternative | [Token Action HUD WFRP4e](https://foundryvtt.com/packages/token-action-hud-wfrp4e) | [Foundry-Workshop/token-action-hud-wfrp4e](https://github.com/Foundry-Workshop/token-action-hud-wfrp4e) | 14.360 | Version 3.3.0 is a selected snapshot; requires compatible Token Action HUD Core. Check optional Up in Arms integration and avoid a second HUD. |
 
 ## Optional homebrew and rule variants
 
-| Priority | Module / official package | Core verified | Purpose and compatibility notes |
-| --- | --- | --- | --- |
-| Conditional | [WFRP4e Unofficial Grimoire](https://foundryvtt.com/packages/wfrp4e-unofficial-grimoire) | 14 | Version 14.0.1 is a selected snapshot. Unofficial spells and careers; GM approval required, not official rules. |
-| Conditional | [Artantares' Advanced Criticals](https://foundryvtt.com/packages/artantares-advanced-criticals) | 14 | Version 2.0.0 is a selected snapshot. Optional alternative critical table rules; do not combine with another critical replacement. |
+| Priority | Module / official package | Source repository | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- | --- |
+| Conditional | [WFRP4e Unofficial Grimoire](https://foundryvtt.com/packages/wfrp4e-unofficial-grimoire) | [UBERWALD / Gitea](https://www.uberwald.me/gitea/public/wfrp4e-unofficial-grimoire) | 14 | Version 14.0.1 is a selected snapshot. Unofficial spells and careers; GM approval required, not official rules. |
+| Conditional | [Artantares' Advanced Criticals](https://foundryvtt.com/packages/artantares-advanced-criticals) | [artptz/wfrp4e-advanced-criticals](https://github.com/artptz/wfrp4e-advanced-criticals) | 14 | Version 2.0.0 is a selected snapshot. Optional alternative critical table rules; do not combine with another critical replacement. |
 
 ## Migration notes - not active recommendations
 
-| Historical package | Evidence / last verified | v14 action |
-| --- | --- | --- |
-| [Forien's Armoury](https://foundryvtt.com/packages/forien-armoury) | 13.342 | Hold until a compatible core/system release or credible runtime test exists. Use official and native item rules first. |
-| [Enemy in Shadows fan maps](https://foundryvtt.com/packages/wfrp4e-eis-maps) | 12 | Hold; verify walls, lights, scenes, notes and journal references before using on v14. |
-| [Death on the Reik fan maps](https://foundryvtt.com/packages/wfrp4e-dotr-maps) | 12 | Hold; prefer the licensed adventure scenes as a baseline. |
-| [Power Behind the Throne fan maps](https://foundryvtt.com/packages/wfrp4e-pbth-maps) | 12 | Hold; test imports in a disposable world before adopting. |
-| [Italian localization](https://foundryvtt.com/packages/FoundryVTT-wfrp4e-it) | No verified release in the reviewed registry listing | Do not assume v14/system 10 compatibility. Check current system translations and any maintained localization separately. |
-| [Times Up](https://foundryvtt.com/packages/times-up) | 13.351; maintainer announced no v14 release | Use core and system effect expiration. |
-| [Active Token Effects](https://foundryvtt.com/packages/ATL) | 13 | Hold; use native vision/light and supported rules first. |
+| Historical package | Source repository | Evidence / last verified | v14 action |
+| --- | --- | --- | --- |
+| [Forien's Armoury](https://foundryvtt.com/packages/forien-armoury) | [Forien/foundryvtt-forien-armoury](https://github.com/Forien/foundryvtt-forien-armoury) | 13.342 | Hold until a compatible core/system release or credible runtime test exists. Use official and native item rules first. |
+| [Enemy in Shadows fan maps](https://foundryvtt.com/packages/wfrp4e-eis-maps) | [LeRatierBretonnien/wfrp4e-eis-maps](https://gitlab.com/LeRatierBretonnien/wfrp4e-eis-maps) | 12 | Hold; verify walls, lights, scenes, notes and journal references before using on v14. |
+| [Death on the Reik fan maps](https://foundryvtt.com/packages/wfrp4e-dotr-maps) | Not confirmed | 12 | Hold; prefer the licensed adventure scenes as a baseline. |
+| [Power Behind the Throne fan maps](https://foundryvtt.com/packages/wfrp4e-pbth-maps) | Not confirmed | 12 | Hold; test imports in a disposable world before adopting. |
+| [Italian localization](https://foundryvtt.com/packages/FoundryVTT-wfrp4e-it) | [riccisi/foundryvtt-wfrp4e-lang-it-it](https://gitlab.com/riccisi/foundryvtt-wfrp4e-lang-it-it) | No verified release in the reviewed registry listing | Do not assume v14/system 10 compatibility. Check current system translations and any maintained localization separately. |
+| [Times Up](https://foundryvtt.com/packages/times-up) | [tposney/times-up](https://gitlab.com/tposney/times-up) | 13.351; maintainer announced no v14 release | Use core and system effect expiration. |
+| [Active Token Effects](https://foundryvtt.com/packages/ATL) | [kandashi/Active-Token-Lighting](https://github.com/kandashi/Active-Token-Lighting) | 13 | Hold; use native vision/light and supported rules first. |
 
 ## System-specific smoke tests
 
