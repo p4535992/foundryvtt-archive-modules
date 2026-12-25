@@ -44,28 +44,28 @@ Organize media by purpose, collection and source instead of storing everything i
 ```text
 assets/
   images/
-    custom/
-      campaign-id/
-        shared/
-          actors/
-          artwork/
-          cards/
-          items/
-          maps/
-          tiles/
-          tokens/
+    shared/
+      actors/
+      artwork/
+      cards/
+      items/
+      maps/
+      tiles/
+      tokens/
   sounds/
-    custom/
-      campaign-id/
-        shared/
-          ambience/
-          effects/
-          music/
+    shared/
+      ambience/
+      effects/
+      music/
   documents/
   licenses/
 ```
 
-For content modules, use the source layout defined by the module template and keep the module ID in the installed path, for example `modules/my-module/assets/images/custom/my-module/shared/tokens/harbor_guard_TKN.webp`. Do not edit a third-party module's installed assets in place: an update can overwrite them. Keep custom replacements in your own world asset collection or content module and update references deliberately.
+For content modules, use the [compendium template's media layout](https://github.com/p4535992/foundryvtt-module-compendium-template/blob/main/wiki/development.md#where-to-put-media): keep images under `src/assets/images/<collection>/` and sounds under `src/assets/sounds/<collection>/`. Use `shared/` as the default collection and add sibling collections when needed. The installed module directory already supplies the module ID; do not repeat it or add a `custom/` wrapper inside the asset tree. For example, a token is installed as `modules/my-module/assets/images/shared/tokens/harbor_guard_TKN.webp`, and an audio effect as `modules/my-module/assets/sounds/shared/effects/bell.ogg`. Do not edit a third-party module's installed assets in place: an update can overwrite them. Keep custom replacements in your own world asset collection or content module and update references deliberately.
+
+Moulinette Media Search is optional. If you use it, configure the installed collection directories as local index sources and reindex them after moving files. The content module does not need to reproduce Moulinette's default publisher/pack hierarchy.
+
+When migrating an existing module from the older publisher-style tree, move its collections into `images/` and `sounds/` without changing filenames or document IDs. Back up the world and export locally edited compendiums first. Update references, rebuild and recompile affected packs; update previously imported world documents separately. Reconfigure any media indexes.
 
 When moving assets, check actor portraits, prototype tokens, item images, journal pages, cards, playlist entries, tile textures, scene backgrounds and embedded Adventure documents. Keep paths relative to Foundry's supported asset locations. Never link to local workstation absolute paths in distributed content.
 
