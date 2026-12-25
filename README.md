@@ -15,14 +15,14 @@ These practical, release-oriented guides complement the source-project archive b
 
 ## Minimal operational profiles (v14)
 
-These are compact starting selections for actual play, excluding purely animated and cosmetic add-ons. The complete catalogs above remain available and unchanged. Counts exclude game systems, additional mandatory dependencies, optional modules, preparation tools and premium content.
+These single-table shortlists prioritize combat automation and practical campaign tools without purely animated or cosmetic add-ons. Free and paid options appear together, with priorities and dependencies distinguished. Counts include conditional, preparation and premium entries, not additional transitive dependencies.
 
-| System | Minimal profile | Selected packages |
-| --- | --- | ---: |
-| D&D 5e | [Minimal module profile](docs/FVTT-V14-MINIMAL-DND5E.md) | 8 |
-| Pathfinder 2e | [Minimal module profile](docs/FVTT-V14-MINIMAL-PF2E.md) | 6 |
-| Warhammer Fantasy Roleplay 4e | [Minimal module profile](docs/FVTT-V14-MINIMAL-WFRP4E.md) | 2 |
-| Black Flag / Tales of the Valiant | [Minimal module profile](docs/FVTT-V14-MINIMAL-BLACK-FLAG.md) | 3 |
+| System | Minimal profile | Shortlist entries | Paid options |
+| --- | --- | ---: | ---: |
+| D&D 5e | [Minimal module profile](docs/FVTT-V14-MINIMAL-DND5E.md) | 20 | 5 |
+| Pathfinder 2e | [Minimal module profile](docs/FVTT-V14-MINIMAL-PF2E.md) | 16 | 2 |
+| Warhammer Fantasy Roleplay 4e | [Minimal module profile](docs/FVTT-V14-MINIMAL-WFRP4E.md) | 14 | 3 |
+| Black Flag / Tales of the Valiant | [Minimal module profile](docs/FVTT-V14-MINIMAL-BLACK-FLAG.md) | 13 | 3 |
 
 ## Reference templates
 
@@ -57,7 +57,6 @@ Modules marked **TODO** still need a v14 update. Each manifest link shows the la
 | [Playlist Importer](https://github.com/p4535992/foundryvtt-playlist-import) | Imports audio files into Foundry playlists. | [v14](https://github.com/p4535992/foundryvtt-playlist-import/blob/main/src/module.json) |
 | [PnP - Pointer and Pings!](https://github.com/p4535992/foundryvtt-pointer) | Adds customizable pointers and pings to scenes. | [v14](https://github.com/p4535992/foundryvtt-pointer/blob/main/src/module.json) |
 | [Sadness Chan](https://github.com/p4535992/foundryvtt-sadness-chan) **TODO** | Posts tongue-in-cheek messages in chat after unlucky rolls. | [v11](https://github.com/p4535992/foundryvtt-sadness-chan/blob/master/src/module.json) |
-| [Safety Tools](https://github.com/p4535992/foundryvtt-safety-tools) | Lets players share safety cards such as Pause, Rewind, and Fast Forward from the scene controls. | [v14](https://github.com/p4535992/foundryvtt-safety-tools/blob/main/src/module.json) |
 | [Scene Transitions](https://github.com/p4535992/foundryvtt-scene-transitions) **TODO** | Adds scene transitions and displays narration slides from journals or macros. | [v13](https://github.com/p4535992/foundryvtt-scene-transitions/blob/master/src/module.json) |
 | [Soft Delete](https://github.com/p4535992/foundryvtt-soft-delete) | Lets GMs review, move, or soft-delete multiple files in the File Picker. | [v14](https://github.com/p4535992/foundryvtt-soft-delete/blob/main/src/module.json) |
 | [Theatre Inserts](https://github.com/p4535992/foundryvtt-module-theatre-variant) | Displays portraits and dialogue in a visual novel style. | [v14](https://github.com/p4535992/foundryvtt-module-theatre-variant/blob/master/src/module.json) |

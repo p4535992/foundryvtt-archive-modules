@@ -64,7 +64,7 @@ Start with the [shared catalog](FVTT-V14-MODULES-SHARED.md) for registry links, 
 
 | Workflow | Preferred choice | Compatibility and overlap notes |
 | --- | --- | --- |
-| Permissions and preparation | Ownership Viewer, Safety Tools, Pin Cushion, Baileywiki Mass Edit | General-purpose candidates. Check permissions, document edits and v14 scene levels. |
+| Permissions and preparation | Ownership Viewer, Monk's Enhanced Journal, Pin Cushion, Baileywiki Mass Edit | General-purpose candidates. Check journal permissions, document edits, v14 scene levels and system-specific journal/shop support. |
 | Turn management | Native tracker; Monk's Combat Details if needed | The shared module has a v14 declaration; no dedicated Black Flag integration was established in this review. Validate initiative, targeting and turn transitions. |
 | Party rolls and conditions | Black Flag Token Bar | Prefer its native actor-roll calls over Monk's TokenBar or another party bar; do not assume other systems' roll adapters support Black Flag. |
 | Token information | Sephral's Token Tooltips, if needed | No dedicated Black Flag preset was found in the reviewed presets file. Validate custom fields, Luck, HP and defenses, and test player visibility. Do not enable Health Estimate or a competing passive overlay. |

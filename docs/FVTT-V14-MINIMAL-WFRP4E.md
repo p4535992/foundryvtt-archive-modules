@@ -4,50 +4,41 @@ Catalog snapshot: 2026-12-25. Target: [Foundry VTT 14.371](https://foundryvtt.co
 
 [Full system catalog](FVTT-V14-MODULES-WFRP4E.md) · [Full shared catalog](FVTT-V14-MODULES-SHARED.md) · [Asset guidelines](FVTT-ASSET-GUIDELINES.md) · [Repository index](../README.md)
 
-This is a deliberately small, standalone operational selection drawn from the existing catalogs. **2 selected packages** in the starting profile, excluding the game system and any additional mandatory dependencies. It is not a tested lockfile. No purely animated or cosmetic add-ons, duplicate displays, experimental alternatives or settings exports are included in the starting selection.
+A curated, non-cosmetic shortlist focused on combat speed, useful automation, campaign management and high-value content. **14 entries, including 3 paid options.** This is a shortlist, not an enable-all preset or tested dependency lockfile.
 
-Native WFRP4e first. Its own opposed tests, Success Levels, wounds, criticals, careers and Advancement/Advantage rules are the reason to keep the runtime stack particularly small. The system ID is wfrp4e; use the 4th Edition rules, not another Warhammer ruleset.
+Native WFRP4e combat rules plus a practical action HUD. Preserve opposed tests, Success Levels, armour, wounds, criticals and the chosen Advantage rules rather than replacing them with generic automation.
 
-## Starting profile
+## Unified module selection
 
-| Role | Module / official package | Source repository | Core verified | Why include it |
-| --- | --- | --- | --- | --- |
-| Base | [Ownership Viewer](https://foundryvtt.com/packages/permission_viewer) | [mclemente/fvtt-ownership-viewer](https://github.com/mclemente/fvtt-ownership-viewer) | 14 | Inspect document ownership and player access. |
-| Base | [Safety Tools](https://foundryvtt.com/packages/safety-tools) | [p4535992/foundryvtt-safety-tools](https://github.com/p4535992/foundryvtt-safety-tools) | 14 | Quick access to agreed table safety signals. |
+| Priority | Module / official package | Source repository | Access | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- | --- | --- |
+| Recommended | [Warhammer Battle HUD](https://foundryvtt.com/packages/warhammer-battle-hud) | [TomWa-Foundry-VTT-Workshop/warhammer-battle-hud](https://github.com/TomWa-Foundry-VTT-Workshop/warhammer-battle-hud) | Free / public | 14 | TomWa's system-aware action HUD uses native sheet calls for attacks, spells, skills, conditions and Advantage. Verify the 4e mode; use only one action HUD. |
+| Recommended | [Monk's Enhanced Journal](https://foundryvtt.com/packages/monks-enhanced-journal) | [ironmonk108/monks-enhanced-journal](https://github.com/ironmonk108/monks-enhanced-journal) | Free / public | 14 | Campaign journals, quests, notes and tabs. Release 14.02; verify journal permissions and system-specific tools. |
+| Conditional | [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details) | [ironmonk108/monks-combat-details](https://github.com/ironmonk108/monks-combat-details) | Free / public | 14 | Turn notifications and initiative handling only if needed. Confirm behavior with native opposed tests and the Advantage workflow. |
+| Conditional | [Sephral's Token Tooltips](https://foundryvtt.com/packages/sephrals-token-tooltips) | [Sephral/sephrals-token-tooltips](https://github.com/Sephral/sephrals-token-tooltips) | Free / public | 14.371 | Generic/custom WFRP fields; test wounds, defenses and GM-only visibility before use. |
+| Conditional | [WFRP4e Pursuits](https://foundryvtt.com/packages/wfrp4e-pursuits) | [Tiamanti/WFRP4e-Pursuits](https://github.com/Tiamanti/WFRP4e-Pursuits) | Free / public | 14 | Chase procedures only for campaigns using the relevant rules. Test with Up in Arms when required. |
+| Conditional | [Item Piles](https://foundryvtt.com/packages/item-piles) | [fantasycalendar/FoundryVTT-ItemPiles](https://github.com/fantasycalendar/FoundryVTT-ItemPiles) | Free / public | 14 | Loot, merchants and inventory automation; use one shop/loot engine, not overlapping journal shop automations. |
+| Dependency | [Item Piles - Warhammer adapter](https://foundryvtt.com/packages/item-piles-warhammer) | [TomWa-Foundry-VTT-Workshop/item-piles-warhammer](https://github.com/TomWa-Foundry-VTT-Workshop/item-piles-warhammer) | Free / public | 14 | Matching WFRP currency/item adapter; validate transfers and conversions. |
+| Preparation | [Enemy Forge (WFRP4e NPC Templates)](https://foundryvtt.com/packages/wfrp4e-npc-templates) | [TomWa-Foundry-VTT-Workshop/wfrp4e-npc-templates](https://github.com/TomWa-Foundry-VTT-Workshop/wfrp4e-npc-templates) | Free / public | 14 | Enemy Forge for NPC generation; source contains validation/lint/tests. Full talent and item data requires licensed core content. |
+| Optional | [Ownership Viewer](https://foundryvtt.com/packages/permission_viewer) | [mclemente/fvtt-ownership-viewer](https://github.com/mclemente/fvtt-ownership-viewer) | Free / public | 14 | Inspect ownership when preparing or diagnosing player access. |
+| Preparation | [Baileywiki Mass Edit](https://foundryvtt.com/packages/multi-token-edit) | [Aedif/multi-token-edit](https://github.com/Aedif/multi-token-edit) | Free / public | 14.367 | Bulk scene editing and reusable presets; only enable when useful. |
+| Preparation | [Pin Cushion](https://foundryvtt.com/packages/pin-cushion) | [p4535992/foundryvtt-pin-cushion](https://github.com/p4535992/foundryvtt-pin-cushion) | Free / public | 14 | Create linked map notes efficiently; keep native pins if sufficient. |
+| Premium content | [Warhammer Fantasy Roleplay 4e - Core Module](https://foundryvtt.com/packages/wfrp4e-core) | — | Paid | 14 | First content purchase to consider: licensed 4e careers, skills, talents, items and rules; useful for native automation and NPC preparation. |
+| Premium content | [Up in Arms](https://foundryvtt.com/packages/wfrp4e-up-in-arms) | — | Paid | 14 | Optional combat and equipment supplement; choose only if using its rules, including the applicable Advantage variant. |
+| Premium content | [Winds of Magic](https://foundryvtt.com/packages/wfrp4e-wom) | — | Paid | 14 | Magic careers, spells and rules if needed for the campaign. |
 
-Install the game system first, then add these modules individually in a test world. Resolve the mandatory dependencies declared by the exact installed manifests (for example [libWrapper](https://foundryvtt.com/packages/lib-wrapper) or [socketlib](https://foundryvtt.com/packages/socketlib) where actually required). Do not install every shared library by default. Some packages have additional required dependencies; the count above is the selected top-level profile, not the complete dependency closure. Keep any visual-only features disabled where possible.
+**Priority:** Recommended = first-choice operational candidate; Conditional = enable only for a specific need; Dependency = install when required by the chosen feature; Optional / Preparation = add only when useful; Premium content = a licensed purchase for the campaign, not a required technical dependency. Paid tools and content are deliberately included in the same table. A dash in the source column means no public source link is established; use the official package page to access paid distribution. Public-source links do not certify every license.
 
-## Add only if needed
+Install the system first, then resolve mandatory dependencies declared by the exact installed manifests (for example [libWrapper](https://foundryvtt.com/packages/lib-wrapper) and [socketlib](https://foundryvtt.com/packages/socketlib) only when required). Do not install all conditional rows at once. No purely animated, cosmetic dice or effects-only modules are selected. If an optional tool requires a visual library that you do not want, omit that tool rather than bypassing mandatory dependencies.
 
-| Role | Module / official package | Source repository | Core verified | Why include it |
-| --- | --- | --- | --- | --- |
-| Preferred optional HUD | [Warhammer Battle HUD](https://foundryvtt.com/packages/warhammer-battle-hud) | [TomWa-Foundry-VTT-Workshop/warhammer-battle-hud](https://github.com/TomWa-Foundry-VTT-Workshop/warhammer-battle-hud) | 14 | Choose only if a separate action interface helps; repository includes tests, not run here. Verify 4e opposed tests and Advantage. |
-| Optional GM tool | [Enemy Forge (WFRP4e NPC Templates)](https://foundryvtt.com/packages/wfrp4e-npc-templates) | [TomWa-Foundry-VTT-Workshop/wfrp4e-npc-templates](https://github.com/TomWa-Foundry-VTT-Workshop/wfrp4e-npc-templates) | 14 | Enemy Forge for NPC creation; licensed core content is needed for full skill, talent and item data. |
-| Conditional | [Sephral's Token Tooltips](https://foundryvtt.com/packages/sephrals-token-tooltips) | [Sephral/sephrals-token-tooltips](https://github.com/Sephral/sephrals-token-tooltips) | 14.371 | Generic/custom fields only; validate WFRP wounds, defenses and visibility before enabling. |
-| Optional | [Item Piles](https://foundryvtt.com/packages/item-piles) | [fantasycalendar/FoundryVTT-ItemPiles](https://github.com/fantasycalendar/FoundryVTT-ItemPiles) | 14 | Merchants and loot containers, only if the campaign needs them. |
-| Required with Item Piles | [Item Piles - Warhammer adapter](https://foundryvtt.com/packages/item-piles-warhammer) | [TomWa-Foundry-VTT-Workshop/item-piles-warhammer](https://github.com/TomWa-Foundry-VTT-Workshop/item-piles-warhammer) | 14 | Use only with Item Piles if native money and inventory are insufficient; verify currency conversions. |
+## Compatibility and conflict policy
 
-These are not part of the 2-package starting profile. If an optional module requires additional visual assets or animation libraries that you do not want to install, skip that optional module rather than bypassing its dependencies.
+The system itself handles most combat automation. Do not mix the Warhammer HUD with another action HUD or D&D5e combat engines. Use exactly the selected 4e Advantage variant and avoid duplicate condition automation. Enable paid supplements only when their rules are used.
 
-## Optional GM preparation tools
-
-| Role | Module / official package | Source repository | Core verified | Why include it |
-| --- | --- | --- | --- | --- |
-| Preparation only | [Baileywiki Mass Edit](https://foundryvtt.com/packages/multi-token-edit) | [Aedif/multi-token-edit](https://github.com/Aedif/multi-token-edit) | 14.367 | Bulk scene editing, reusable presets and linked objects; enable in the authoring world when needed. |
-| Preparation only | [Pin Cushion](https://foundryvtt.com/packages/pin-cushion) | [p4535992/foundryvtt-pin-cushion](https://github.com/p4535992/foundryvtt-pin-cushion) | 14 | Create and maintain linked journal map notes; use in the campaign only if its pin features are needed. |
-
-These are shared tools, not required for every live session. Enable them only when their authoring or map-note workflows are useful. [Token Variant Art](https://github.com/Aedif/TokenVariants) remains the preferred long-term art-mapping tool, but is outside this minimum profile until its v14 compatibility is established. Use native image selection meanwhile.
-
-## Premium content
-
-The [licensed WFRP4e Core Module](https://foundryvtt.com/packages/wfrp4e-core) is the first content purchase to consider, not a technical requirement for the free system. Add only the campaign and optional rulebooks you actually use; see the full premium table.
-
-## Avoid duplicate automation
-
-Keep native opposed tests, damage, criticals, and Advantage authoritative. Use one HUD, not both Warhammer Battle HUD and another action HUD. Do not introduce D&D5e or PF2e rule-automation libraries. Prefer native inventory and conditions to new scripts.
+[Token Variant Art](https://github.com/Aedif/TokenVariants) remains the preferred artwork mapper when V14 validation is established; use native art selection meanwhile.
 
 ## Quick acceptance test
 
-Test opposed attack and defense, Success Levels, armour, wounds, critical injuries, conditions and the chosen Advantage rule. Check HUD actions against native rolls if enabled, and test player permissions.
+Test opposed attack and defense, Success Levels, armour, wounds, criticals, conditions and Advantage. Check the HUD and native sheet produce equivalent actions. Validate merchant currency and player permissions if enabled.
 
-Use a cloned world and the exact installed core, system and module versions. The Core verified column is inherited from the full catalog's publisher declarations; it is not independent runtime certification. Source links are inherited from those catalogs and have not been independently re-audited here. Record the working versions before upgrading. No module settings are prescribed or imported.
+Use a cloned world and the exact installed core, system and module versions. Core verification is a publisher declaration, not independent runtime certification. Most source links and version evidence are inherited from the full catalogs; the new journal and paid-tool entries were checked against their published manifests or listings. No runtime tests, purchases, settings imports or workflow executions were performed.

@@ -26,7 +26,7 @@ The **Core verified** column records the publisher-declared Foundry version visi
 
 ## Start with a small stack
 
-Start with the unmodified game system, then add dependencies and a small set of quality-of-life modules (Ownership Viewer, Cautious Gamemaster's Pack, Safety Tools). Add preparation tools when needed. Add combat, inventory, and audiovisual automation in separate batches, testing as a GM and a player. Avoid installing multiple modules that modify the same hook, roll, vision rule, calendar, tracker or interface.
+Start with the unmodified game system, then add dependencies and a small set of quality-of-life modules (Ownership Viewer, Cautious Gamemaster's Pack, Monk's Enhanced Journal). Add preparation tools when needed. Add combat, inventory, and audiovisual automation in separate batches, testing as a GM and a player. Avoid installing multiple modules that modify the same hook, roll, vision rule, calendar, tracker or interface.
 
 **Choose one workflow per feature:** native calendar or one calendar extension; native effects or one display extension; native combat tracker or one tracker replacement; native token artwork selection or one indexing workflow. Add system-specific rules automation only from the appropriate system catalog. In particular, do not install the D&D5e automation stack in PF2e, WFRP4e or Black Flag. Avoid treating the shared catalog as an enable-all preset. For Black Flag, prefer its native activity and damage workflows, its system-specific Token Bar and one Item Piles integration if needed. The shared catalog does not establish support for all Black Flag adapters; consult the dedicated system catalog.
 
@@ -48,7 +48,6 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | --- | --- | --- | --- | --- |
 | Recommended | [Cautious Gamemaster's Pack](https://foundryvtt.com/packages/CautiousGamemastersPack) | [cs96and/FoundryVTT-CGMP](https://github.com/cs96and/FoundryVTT-CGMP) | 14 | Prevent accidental out-of-character or GM speaker mistakes and improve chat handling. |
 | Recommended | [Ownership Viewer](https://foundryvtt.com/packages/permission_viewer) | [mclemente/fvtt-ownership-viewer](https://github.com/mclemente/fvtt-ownership-viewer) | 14 | See who can access documents; formerly Permission Viewer. |
-| Recommended | [Safety Tools](https://foundryvtt.com/packages/safety-tools) | [p4535992/foundryvtt-safety-tools](https://github.com/p4535992/foundryvtt-safety-tools) | 14 | Provide quick access to table safety signals. |
 | Optional | [Chat Portrait](https://foundryvtt.com/packages/chat-portrait) | [p4535992/foundryvtt-chat-portrait](https://github.com/p4535992/foundryvtt-chat-portrait) | 14 | Character portraits and speaker identification in chat. |
 | Optional | [Chat Media](https://foundryvtt.com/packages/chat-media) | [p4535992/foundryvtt-chat-media](https://github.com/p4535992/foundryvtt-chat-media) | 14 | Share images and compatible video links in chat. |
 | Optional | [Share Media](https://foundryvtt.com/packages/share-media) | [DarKDinDoN/share-media](https://github.com/DarKDinDoN/share-media) | 14 | Present handouts and artwork to players. |
@@ -62,6 +61,7 @@ Start with the unmodified game system, then add dependencies and a small set of 
 
 | Priority | Module / official package | Source repository | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- | --- |
+| Recommended | [Monk's Enhanced Journal](https://foundryvtt.com/packages/monks-enhanced-journal) | [ironmonk108/monks-enhanced-journal](https://github.com/ironmonk108/monks-enhanced-journal) | 14 | Release 14.02. Journal types, tabs, search, bookmarks and private notes; central campaign-management tool. Verify system-specific shop and encounter features and journal permissions. Use one inventory or merchant automation owner. |
 | Recommended | [Pin Cushion](https://foundryvtt.com/packages/pin-cushion) | [p4535992/foundryvtt-pin-cushion](https://github.com/p4535992/foundryvtt-pin-cushion) | 14 | Link map notes to journals and customize pins; requires libWrapper. |
 | Alternative | [Monk's Scene Navigation](https://foundryvtt.com/packages/monks-scene-navigation) | [ironmonk108/monks-scene-navigation](https://github.com/ironmonk108/monks-scene-navigation) | 14 | Organize scene navigation and access. |
 | Recommended | [Monk's Wall Enhancement](https://foundryvtt.com/packages/monks-wall-enhancement) | [ironmonk108/monks-wall-enhancement](https://github.com/ironmonk108/monks-wall-enhancement) | 14 | Speed up editing connected walls. |
@@ -128,6 +128,8 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
 | Optional | [Media Optimizer](https://foundryvtt.com/packages/media-optimizer) | 14 | Paid upload conversion utility; prefer offline asset preparation for reproducibility. Not necessary during sessions. |
+| Conditional | [Volumetric Templates](https://foundryvtt.com/packages/levelsvolumetrictemplates) | 14 | Release 4.0.9. Paid 3D area measurement and auto-targeting; publisher explicitly states Midi-QOL compatibility. Use only for multi-level or height-sensitive encounters where native targeting is insufficient. Verify exact system behavior and disable overlapping auto-targeting. |
+| Conditional | [Mindful Encounters](https://foundryvtt.com/packages/mindful-encounters) | 14 | Release 1.3.7. Paid exploration turns, movement and action budgets, dungeon clock and overland mode. Useful for campaigns that need structured exploration rather than another combat engine; validate native exploration and time workflows. |
 
 See the individual system catalogs for paid books and campaigns. No paid utility is required for the recommended baseline.
 
