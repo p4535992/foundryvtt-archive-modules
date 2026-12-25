@@ -4,7 +4,7 @@ Last reviewed: 2026-12-25.
 
 Target reference stack: Foundry VTT **14.371** with [Pathfinder Second Edition (pf2e)](https://foundryvtt.com/packages/pf2e) **8.7.2**. The system's official package listing declares 14.371 as the minimum and verified core build for that release. This is a review baseline, not a tested or pinned installation.
 
-This page contains 26 PF2e-specific package entries. Start with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md) and enable only the system additions you need. Other systems have separate [D&D5e](FVTT-V14-MODULES-DND5E.md) and [Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md) catalogs.
+This page contains 23 PF2e-specific non-premium entries, plus 5 premium packages. Start with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md) and enable only the system additions you need. Other systems have separate [D&D5e](FVTT-V14-MODULES-DND5E.md) and [Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md) catalogs.
 
 ## How to read this catalog
 
@@ -12,7 +12,11 @@ This page contains 26 PF2e-specific package entries. Start with the [shared v14 
 - **Optional:** add only if your table needs the feature.
 - **Dependency:** install when required by a selected module.
 - **Conditional:** enable only after checking system support, dependencies, and overlapping features.
-- **Content:** install for the relevant adventure or library, with the appropriate license.
+- **Alternative:** choose instead of an overlapping module.
+- **Experimental:** evaluate only in a disposable world; not part of the default stack.
+- **Content:** campaign-specific data; paid products are listed separately.
+
+Selection prioritizes useful session workflows, maintainability, explicit integration, test evidence where available, and avoiding duplicate automation. Cosmetic dice replacements are deliberately outside the operational catalog.
 
 The **Core verified** column records the publisher-declared Foundry version visible on the linked official package page when reviewed. It is not the module's own version and is not an independent runtime test. A higher verified build or an open-ended compatibility range does not guarantee support on every v14 build. Open the package page and select a release whose manifest explicitly permits your exact Foundry and game-system versions. Follow the published dependency relationships rather than treating this list as a lockfile. No settings exports are included.
 
@@ -53,16 +57,14 @@ The **Core verified** column records the publisher-declared Foundry version visi
 | Recommended | [PF2e See Simple Scale Statistics](https://foundryvtt.com/packages/pf2e-see-simple-scale-statistics) | 14 | Compare NPC statistics against creature-building benchmarks. |
 | Optional | [PF2e Companion Compendia](https://foundryvtt.com/packages/pf2e-animal-companions) | 14 | Build animal and construct companions and summoner eidolons. |
 | Optional | [Kris's Compendium of Trade Goods - PF2e](https://foundryvtt.com/packages/kctg-2e) | 14 | System-specific trade goods; successor to the discontinued common package. |
-| Conditional | [PF2e Encounter Builder](https://foundryvtt.com/packages/pf2e-encounter-builder) | 14 | Version 0.5.7 is a selected snapshot; publisher describes tests on core 14.361 and PF2e 8.1.2. Recheck encounter budgets, elite/weak creatures and hazards on 8.7.2. |
-| Optional | [PF2e Ratings](https://foundryvtt.com/packages/pf2e-ratings) | 14 | Community ratings for player options, not rules guidance; submissions may require a Discord account. |
-| Conditional | [PF2e Cinematic Merchant](https://foundryvtt.com/packages/pf2e-cinematic-merchant) | 14 | Alternative merchant presentation using native loot/merchant actors. Publisher lists PF2e 6+; test 8.7.2 and avoid competing inventory workflows. |
+| Experimental | [PF2e Cinematic Merchant](https://foundryvtt.com/packages/pf2e-cinematic-merchant) | 14 | Alternative merchant presentation using native loot/merchant actors. Publisher lists PF2e 6+; test 8.7.2 and avoid competing inventory workflows. |
 
 ## Character creation and imports
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
 | Optional | [Pathmuncher](https://foundryvtt.com/packages/pathmuncher) | 14 | Version 2.1.0 is a selected snapshot. Import authorized Pathbuilder character data; dual-class characters are not supported per publisher. Verify feats, ancestry, spells and equipment. |
-| Conditional | [Wayfinder](https://foundryvtt.com/packages/wayfinder-pf2e) | 14.367 | Early-access character-building workflow. Evaluate on disposable actors, check exact PF2e support, and avoid competing builders. |
+| Experimental | [Wayfinder](https://foundryvtt.com/packages/wayfinder-pf2e) | 14.367 | Early-access character-building workflow. Evaluate on disposable actors, check exact PF2e support, and avoid competing builders. |
 
 ## Animations
 
@@ -76,9 +78,20 @@ The **Core verified** column records the publisher-declared Foundry version visi
 | --- | --- | --- | --- |
 | Content | [PF2e - Kingdom Building, Camping & Weather](https://foundryvtt.com/packages/pf2e-kingmaker-tools) | 14 | Kingmaker campaign utilities; install only when relevant. |
 | Content | [Pathfinder - Kingmaker Map Remake (Unofficial)](https://foundryvtt.com/packages/pf2e-kingmaker-map-remake) | 14 | Kingmaker map collection; review its license and use only for the relevant campaign. |
-| Content | [Pathfinder: Kingmaker](https://foundryvtt.com/packages/pf2e-kingmaker) | 14 | Licensed official adventure implementation; selected snapshot 2.4.0 requires core 14.361+. Verify the purchased package and current PF2e support before migration. |
 | Content | [Abomination Vaults Add-ons](https://foundryvtt.com/packages/abomination-vaults-addons) | 14 | Optional additions for the PF2e adventure; check the base adventure, prerequisites and exact package release. |
 | Conditional | [V&K Kingdom Turn Helper](https://foundryvtt.com/packages/vk-kingdom-turn-helper) | 14 | Optional extension for Kingmaker Tools; evaluate campaign house rules and overlap with other kingdom automation. |
+
+## Premium packages — separate from the operational stack
+
+| Priority | Module / official package | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- |
+| Content | [Pathfinder: Kingmaker](https://foundryvtt.com/packages/pf2e-kingmaker) | 14 | Licensed official adventure implementation; selected snapshot 2.4.0 requires core 14.361+. Verify the purchased package and current PF2e support before migration. |
+| Content | [Pathfinder Beginner Box](https://foundryvtt.com/packages/pf2e-beginner-box) | 14 | Official introductory adventure and teaching materials. |
+| Content | [Pathfinder: Abomination Vaults](https://foundryvtt.com/packages/pf2e-abomination-vaults) | 14 | Official complete adventure path; optional purchase. |
+| Content | [Pathfinder Tokens: Monster Core](https://foundryvtt.com/packages/pf2e-tokens-monster-core) | 14 | Official portrait and token art, not rules automation. |
+| Content | [Pathfinder Tokens: Monster Core 2](https://foundryvtt.com/packages/pf2e-tokens-monster-core-2) | 14 | Additional official creature art. |
+
+Paid packages are optional purchases, not automation dependencies. Verify the licensed release and system requirements before installing. Core verification is a publisher declaration, not a runtime test.
 
 ## Migration notes - not active recommendations
 
@@ -102,6 +115,8 @@ The **Core verified** column records the publisher-declared Foundry version visi
 | [Kris's Compendium of Trade Goods (common)](https://foundryvtt.com/packages/kctg-common) | 12.324; discontinued | Use the separate PF2e edition. |
 | [PF2e Stances](https://foundryvtt.com/packages/pf2e-stances) | Older v11 package; functionality absorbed into Toolbelt | Prefer native actions and the maintained Toolbelt feature if needed. |
 | [Beaver's Crafting Module](https://foundryvtt.com/packages/beavers-crafting) | Core v14; publisher's 2026-12-22 test matrix lists PF2e 7.12.2 on core 13.351 | Hold for PF2e 8.7.2 until a current system test is confirmed. Use native crafting first. |
+
+PF2e Encounter Builder is excluded pending correction and tests of hazard XP: the reviewed calculator treated simple hazards as creatures and complex hazards as creatures four levels higher. PF2e Ratings is outside the operational selection because external community ratings are not necessary for play.
 
 The previous inventory also listed drag-ruler integrations, variant rules, localized packages and additional adventure/map packs. These are not treated as v14-ready without a checked current release; evaluate the native ruler and current system options first. This is not a blanket claim that unlisted packages are abandoned.
 

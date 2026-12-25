@@ -4,7 +4,7 @@ Last reviewed: 2026-12-25.
 
 Target reference stack: [Foundry VTT 14.371](https://foundryvtt.com/releases/14.371) with [Warhammer Fantasy Roleplay (wfrp4e)](https://foundryvtt.com/packages/wfrp4e) **10.2.1**. The current system listing covers 4th / 5th Edition; this catalog is for a **4th Edition campaign** only. Do not assume compatibility of fifth-edition rules, The Old World or other Warhammer game systems. This is a review baseline, not a tested or pinned installation.
 
-This page contains 24 system-specific packages. Begin with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md), then install only the content and tools needed for the campaign. See also [D&D5e](FVTT-V14-MODULES-DND5E.md), [PF2e](FVTT-V14-MODULES-PF2E.md) and [asset guidelines](FVTT-ASSET-GUIDELINES.md).
+This page contains 9 operational and homebrew entries, plus 16 separate premium content packages. Begin with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md), then install only the content and tools needed for the campaign. See also [D&D5e](FVTT-V14-MODULES-DND5E.md), [PF2e](FVTT-V14-MODULES-PF2E.md) and [asset guidelines](FVTT-ASSET-GUIDELINES.md).
 
 ## How to read this catalog
 
@@ -12,7 +12,11 @@ This page contains 24 system-specific packages. Begin with the [shared v14 modul
 - **Optional:** add only if your table needs the feature.
 - **Dependency:** install when required by a selected module.
 - **Conditional:** enable only after checking system support, dependencies, and overlapping features.
-- **Content:** install for the relevant adventure or library, with the appropriate license.
+- **Alternative:** choose instead of an overlapping module.
+- **Experimental:** evaluate only in a disposable world; not part of the default stack.
+- **Content:** campaign-specific data; paid products are listed separately.
+
+Selection prioritizes useful session workflows, maintainability, explicit integration, test evidence where available, and avoiding duplicate automation. Cosmetic dice replacements are deliberately outside the operational catalog.
 
 The **Core verified** column records the publisher-declared Foundry version visible on the linked official package page when reviewed. It is not the module's own version and is not an independent runtime test. A higher verified build or an open-ended compatibility range does not guarantee support on every v14 build. Open the package page and select a release whose manifest explicitly permits your exact Foundry and game-system versions. Follow the published dependency relationships rather than treating this list as a lockfile. No settings exports are included.
 
@@ -22,15 +26,16 @@ The **Core verified** column records the publisher-declared Foundry version visi
 
 **Lean/native:** install the free WFRP system, the licensed 4e core module if available, and the relevant official adventure. Keep native opposed tests, Success Levels, wounds, criticals, armour, weapon qualities, conditions, careers and advancement. Test either standard Advantage or the chosen optional Group Advantage rules. Up in Arms and Winds of Magic are optional supplements, not universal dependencies.
 
-**GM preparation:** add Generators and Enemy Forge only if their workflows are useful. Use shared modules selectively: Dice So Nice, Ownership Viewer, Pin Cushion, Polyglot, audio/playlist tools and optional media indexing. For crafting, the publisher of Beaver's Crafting reports testing the combination 5.5.0 + Beaver's System Interface 2.7.1 with WFRP 10.2.1 and core 14.371. That is a publisher test, not a test of this entire stack.
+**GM preparation:** add Generators and Enemy Forge only if their workflows are useful. Use shared modules selectively: Ownership Viewer, Pin Cushion, Polyglot, audio/playlist tools and optional media indexing. For crafting, the publisher of Beaver's Crafting reports testing the combination 5.5.0 + Beaver's System Interface 2.7.1 with WFRP 10.2.1 and core 14.371. That is a publisher test, not a test of this entire stack.
 
 **Additional automation:** choose at most one combat/action HUD. Prefer native money, trade and item workflows before adding Item Piles and its WFRP adapter. Check native night vision, conditions and critical tables before enabling replacements. Do not use the D&D5e Midi-QOL/DAE stack or PF2e-specific rules utilities.
 
-## Official rules and campaign supplements
+## Premium packages — official rules and campaign supplements
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
-| Recommended | [Warhammer Fantasy Roleplay 4e - Core Module](https://foundryvtt.com/packages/wfrp4e-core) | 14 | Licensed 4e core rulebook content; selected snapshot 8.0.2. Required by some supplements. The free system can run without this paid content. |
+| Content | [Warhammer Fantasy Roleplay 4e - Core Module](https://foundryvtt.com/packages/wfrp4e-core) | 14 | Licensed 4e core rulebook content; selected snapshot 8.0.2. Required by some supplements. The free system can run without this paid content. |
+| Content | [Middenheim: City of the White Wolf](https://foundryvtt.com/packages/wfrp4e-middenheim) | 14 | Official city sourcebook; useful for northern Empire campaigns. |
 | Content | [Warhammer Fantasy Roleplay 4e - Starter Set](https://foundryvtt.com/packages/wfrp4e-starter-set) | 14 | Licensed beginner adventure, pregenerated characters and Ubersreik material. |
 | Content | [Rough Nights & Hard Days](https://foundryvtt.com/packages/wfrp4e-rnhd) | 14 | Licensed collection of interlocking adventures. |
 | Content | [Up in Arms](https://foundryvtt.com/packages/wfrp4e-up-in-arms) | 14 | Licensed combat and martial rules supplement; choose whether to use its optional combat and group Advantage rules. |
@@ -43,7 +48,8 @@ The **Core verified** column records the publisher-declared Foundry version visi
 
 These are licensed commercial content packages from the official ecosystem. Purchase or obtain access through the authorized distributor if required; the listing is not a download entitlement. Registry verification on v14 does not prove that every purchased supplement has been tested with system 10.2.1. Verify the exact premium release and dependencies, choose the 4e implementation, and test imports in a disposable world.
 
-## The Enemy Within - campaign order
+
+## Premium packages — The Enemy Within campaign order
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
@@ -63,9 +69,9 @@ Use the official adventure import workflow for the volumes you own; do not assum
 | Conditional | [WFRP4e Pursuits](https://foundryvtt.com/packages/wfrp4e-pursuits) | 14 | Simple/complex pursuit workflow in chat; complex pursuits require Up in Arms. Verify chosen chase rules. |
 | Conditional | [WFRP4e Night Vision](https://foundryvtt.com/packages/wfrp4e-night-vision) | 14 | Night vision extension; start with native traits and detection, and check interaction with other vision modules. |
 | Dependency | [Item Piles - Warhammer adapter](https://foundryvtt.com/packages/item-piles-warhammer) | 14 | WFRP currency and items adapter for Item Piles. Install only when the shared Item Piles workflow is explicitly chosen. |
-| Conditional | [Enemy Forge (WFRP4e NPC Templates)](https://foundryvtt.com/packages/wfrp4e-npc-templates) | 14 | Version 0.9.1 is a selected snapshot; publisher specifies WFRP 10+ and core v14. Full skill, talent and item content requires the licensed core module. |
-| Optional | [Warhammer Battle HUD](https://foundryvtt.com/packages/warhammer-battle-hud) | 14 | Alternative combat HUD. Choose one HUD and compare opposed tests, Advantage and native roll cards. |
-| Optional | [Token Action HUD WFRP4e](https://foundryvtt.com/packages/token-action-hud-wfrp4e) | 14.360 | Version 3.3.0 is a selected snapshot; requires compatible Token Action HUD Core. Check optional Up in Arms integration and avoid a second HUD. |
+| Optional | [Enemy Forge (WFRP4e NPC Templates)](https://foundryvtt.com/packages/wfrp4e-npc-templates) | 14 | Version 0.9.1 is a selected snapshot; publisher specifies WFRP 10+ and core v14. Source has validation, lint and tests; runtime not tested here. Full skill, talent and item content requires the licensed core module. |
+| Optional | [Warhammer Battle HUD](https://foundryvtt.com/packages/warhammer-battle-hud) | 14 | Preferred candidate for a combat HUD; source has system adapters and automated tests, not run here. Choose one HUD and compare opposed tests, Advantage and native roll cards. |
+| Alternative | [Token Action HUD WFRP4e](https://foundryvtt.com/packages/token-action-hud-wfrp4e) | 14.360 | Version 3.3.0 is a selected snapshot; requires compatible Token Action HUD Core. Check optional Up in Arms integration and avoid a second HUD. |
 
 ## Optional homebrew and rule variants
 

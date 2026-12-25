@@ -4,7 +4,7 @@ Last reviewed: 2026-12-25.
 
 Target reference stack: Foundry VTT **14.371** with [Dungeons & Dragons Fifth Edition (dnd5e)](https://foundryvtt.com/packages/dnd5e) **6.1.2**. The official system listing declares a minimum core version of 14.367 for that system release. This is a review baseline, not a tested or pinned installation.
 
-This page contains 21 D&D-specific package entries (including conditional candidates and dependencies). Start with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md) for general utilities, then add the modules below. Other systems have separate [Pathfinder](FVTT-V14-MODULES-PF2E.md) and [Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md) catalogs.
+This page contains 20 D&D-specific operational entries, plus 5 premium packages. Start with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md) for general utilities, then add the modules below. Other systems have separate [Pathfinder](FVTT-V14-MODULES-PF2E.md) and [Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md) catalogs.
 
 ## How to read this catalog
 
@@ -12,7 +12,11 @@ This page contains 21 D&D-specific package entries (including conditional candid
 - **Optional:** add only if your table needs the feature.
 - **Dependency:** install when required by a selected module.
 - **Conditional:** enable only after checking system support, dependencies, and overlapping features.
-- **Content:** install for the relevant adventure or library, with the appropriate license.
+- **Alternative:** choose instead of an overlapping module.
+- **Experimental:** evaluate only in a disposable world; not part of the default stack.
+- **Content:** campaign-specific data; paid products are listed separately.
+
+Selection prioritizes useful session workflows, maintainability, explicit integration, test evidence where available, and avoiding duplicate automation. Cosmetic dice replacements are deliberately outside the operational catalog.
 
 The **Core verified** column records the publisher-declared Foundry version visible on the linked official package page when reviewed. It is not the module's own version and is not an independent runtime test. A higher verified build or an open-ended compatibility range does not guarantee support on every v14 build. Open the package page and select a release whose manifest explicitly permits your exact Foundry and game-system versions. Follow the published dependency relationships rather than treating this list as a lockfile. No settings exports are included.
 
@@ -24,11 +28,23 @@ The **Core verified** column records the publisher-declared Foundry version visi
 
 **Advanced automation:** the reviewed starting pair is Midi-QOL 14.7.5 and DAE 14.6.14 on core 14.371. These releases are in the publisher-stated D&D5e v6 compatibility branches, but the complete combination has not been run here. Layer them over the baseline. Add one premade library at a time, checking its current dependencies and whether the same item already has automation. Do not assume a v14 release for a module built against D&D5e 5.x works with D&D5e 6.x. In a clone of the world, test attacks, saves, damage, healing, concentration, reaction prompts, rest and item use before adding animations.
 
+## Midi-QOL integration and conflict policy
+
+| Workflow | Preferred owner | Other modules |
+| --- | --- | --- |
+| Attack, damage, saves, concentration and reactions | Midi-QOL | Nik's DnD5e Tweaks explicitly defers overlapping features; confirm this with the exact installed versions. No independent auto-damage or roll-workflow replacement. |
+| Advanced effect handling | DAE and Midi-QOL | Avoid a second condition engine; use compatible premades. |
+| Item automation | Cauldron / Gambit's / Midi Item Showcase | Select one implementation per item. Cauldron lists Gambit's, Midi Item Showcase, Tidy5e, D&D Beyond Importer and several visual tools as optional supported integrations. |
+| Turn handling | Monk's Combat Details | Complementary scope, not verified interoperability. Review target restoration, initiative, placeholders and automatic sheet opening against Nik's features and Midi-QOL reactions. |
+| Passive token info | Sephral's Token Tooltips | No competing health overlay; verify GM/player information visibility. |
+
+[Nik's documented Midi-QOL behavior](https://foundryvtt.com/packages/niks-dnd5e-tweaks), [Monk's feature list](https://foundryvtt.com/packages/monks-combat-details), [Cauldron integration list](https://foundryvtt.com/packages/chris-premades), [Midi-QOL release compatibility](https://foundryvtt.com/packages/midi-qol). These are explicit publisher statements where noted; the combined stack has not been tested here. Avoid Ready Set Roll, Auto Damage Rolls and other parallel attack/damage pipelines in the Midi-QOL profile unless a specific supported integration is demonstrated. No settings exports.
+
 ## Rules and quality of life
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
-| Recommended | [Custom D&D 5e](https://foundryvtt.com/packages/custom-dnd5e) | 14.369 | D&D-specific rules and interface adjustments; avoid changing the same rules in other modules. |
+| Conditional | [Custom D&D 5e](https://foundryvtt.com/packages/custom-dnd5e) | 14.369 | D&D-specific rules and interface adjustments; only enable features that do not overlap Midi-QOL or Nik's tweaks; no blanket compatibility claim. |
 | Optional | [Tidy 5e Sheets](https://foundryvtt.com/packages/tidy5e-sheet) | 14 | Alternative actor and item sheets; choose a release matching the exact system version. |
 | Optional | [Token Action HUD D&D 5e](https://foundryvtt.com/packages/token-action-hud-dnd5e) | 14.368 | Version 2.2.0 is a selected snapshot. Requires Token Action HUD Core, now listed in the shared catalog; check the core/adapter pair and the exact D&D version. |
 | Conditional | [Variant Encumbrance Dnd5e](https://foundryvtt.com/packages/variant-encumbrance-dnd5e) | 14 | Weight or bulk rules; do not combine competing encumbrance implementations. |
@@ -36,18 +52,19 @@ The **Core verified** column records the publisher-declared Foundry version visi
 | Optional | [Rest Recovery for 5e](https://foundryvtt.com/packages/rest-recovery) | 14.371 | Version 7.0.2 is a selected snapshot. Extended rest rules; use as an alternative to native recovery where needed. |
 | Optional | [Wild Magic Surge 5e](https://foundryvtt.com/packages/wild-magic-surge-5e) | 14.367 | Reinstated after a v14 registry verification appeared. Test the chosen 2014/2024 Wild Magic rules and the current system release. |
 | Dependency | [Item Piles D&D5e](https://foundryvtt.com/packages/itempilesdnd5e) | 14 | System adapter for Item Piles; version 1.2.0 is a selected snapshot. Install only with a compatible Item Piles release. |
-| Optional | [D&D5e Combat Difficulty](https://foundryvtt.com/packages/dnd5e-combat-difficulty) | 14 | Encounter budgets for the 2024 rules; verify D&D5e 6.1 compatibility and do not apply the 2024 budget method to a 2014 campaign. |
 
 ## Combat automation and effects
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
-| Conditional | [Midi Quality of Life Improvements](https://foundryvtt.com/packages/midi-qol) | 14.371 | Version 14.7.5 is a selected snapshot; publisher states 14.7.4+ supports D&D5e 6.1+. Minimum core 14.371. Use only for an intentional automation workflow. |
-| Conditional | [Dynamic Active Effects](https://foundryvtt.com/packages/dae) | 14.371 | Version 14.6.14 is a selected snapshot; publisher states 14.6.0+ supports D&D5e v6 and is incompatible with earlier D&D versions. This is not a PF2e or WFRP rules dependency. |
-| Conditional | [Cauldron of Plentiful Resources (Chris's Premades)](https://foundryvtt.com/packages/chris-premades) | 14 | Version 2.2.1 is a selected snapshot. Requires Midi-QOL, DAE and other dependencies; check the entire dependency chain and the exact v6 release before enabling. |
+| Recommended | [Midi Quality of Life Improvements](https://foundryvtt.com/packages/midi-qol) | 14.371 | Version 14.7.5 is a selected snapshot; publisher states 14.7.4+ supports D&D5e 6.1+. Minimum core 14.371. Use only for an intentional automation workflow. |
+| Dependency | [Dynamic Active Effects](https://foundryvtt.com/packages/dae) | 14.371 | Version 14.6.14 is a selected snapshot; publisher states 14.6.0+ supports D&D5e v6 and is incompatible with earlier D&D versions. This is not a PF2e or WFRP rules dependency. |
+| Recommended | [Cauldron of Plentiful Resources (Chris's Premades)](https://foundryvtt.com/packages/chris-premades) | 14 | Version 2.2.1 is a selected snapshot. Requires Midi-QOL, DAE and other dependencies; check the entire dependency chain and the exact v6 release before enabling. |
 | Conditional | [Gambit's Premades](https://foundryvtt.com/packages/gambits-premades) | 14 | Version 3.0.8 is a selected snapshot. Requires Midi-QOL and DAE; verify D&D5e 6.1.2 with this release and avoid duplicate premades. |
-| Conditional | [Midi Item Showcase - Community](https://foundryvtt.com/packages/midi-item-showcase-community) | 14.369 | Version 2.6.1 is a selected snapshot; requires Midi-QOL. Verify the current dependency chain and do not assign two automation providers to the same item. |
+| Conditional | [Midi Item Showcase - Community](https://foundryvtt.com/packages/midi-item-showcase-community) | 14.364 | Registry snapshot 2.0.2 reviewed; explicitly requires Midi-QOL. Verify D&D5e 6.1.2 and the current dependency chain; choose one automation provider per item. Do not rely on an older catalog version number. |
 | Conditional | [DFreds Convenient Effects](https://foundryvtt.com/packages/dfreds-convenient-effects) | 14 | Library of ready-made effects for D&D5e. Do not duplicate native conditions or another premade provider; check system dependencies. |
+| Recommended | [Nik's DnD5e Tweaks](https://foundryvtt.com/packages/niks-dnd5e-tweaks) | 14.371 | Publisher explicitly states overlapping features step aside when Midi-QOL handles them. Requires Nik's Foundry Tweaks. Prefer selectively enabled complementary features; test individual switches against Midi-QOL and Monk's Combat Details. |
+| Dependency | [Coven's Automation Toolkit](https://foundryvtt.com/packages/cat) | 14 | Extends Midi-QOL workflow API for premade authors and macro writers; contains no standalone automations. Install when required by the selected automation package or custom macro. |
 
 ## Animations
 
@@ -60,10 +77,20 @@ The **Core verified** column records the publisher-declared Foundry version visi
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
 | Optional | [Kris's Compendium of Trade Goods - D&D5e](https://foundryvtt.com/packages/kctg-5e) | 14 | Trade goods and worldbuilding items for D&D5e. |
-| Content | [Dungeons of Drakkenheim](https://foundryvtt.com/packages/drakkenheim-core) | 14 | Commercial campaign content; purchase/license required; test imports on a fresh world. |
-| Conditional | [Character Builder (DnD 5e - 2024)](https://foundryvtt.com/packages/dnd5e-character-builder) | 14 | Candidate for guided creation and level-up. Publisher declares D&D5e 6.0–6.1 compatibility; live QA pending. Requires the specified content and libWrapper. |
+| Experimental | [Character Builder (DnD 5e - 2024)](https://foundryvtt.com/packages/dnd5e-character-builder) | 14 | Candidate for guided creation and level-up. Publisher declares D&D5e 6.0–6.1 compatibility; live QA pending. Requires the specified content and libWrapper. |
 | Optional | [D&D Beyond Importer](https://foundryvtt.com/packages/ddb-importer) | 14 | Import content you are authorized to access through your own account. Check supported editions, data availability, dependencies and import results. |
+
+## Premium packages — separate from the operational stack
+
+| Priority | Module / official package | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- |
+| Content | [Player's Handbook (2024)](https://foundryvtt.com/packages/dnd-players-handbook) | 14 | Official character creation, advancement, spells and rules. |
+| Content | [Dungeon Master's Guide (2024)](https://foundryvtt.com/packages/dnd-dungeon-masters-guide) | 14 | Official GM rules, items, encounter guidance and prepared scenes. |
+| Content | [Monster Manual (2024)](https://foundryvtt.com/packages/dnd-monster-manual) | 14 | Official creature stat blocks and artwork; test any additional Midi-QOL automation separately. |
+| Content | [Dungeons of Drakkenheim](https://foundryvtt.com/packages/drakkenheim-core) | 14 | Commercial campaign content; purchase/license required; test imports on a fresh world. |
 | Content | [Abomination Vaults (D&D 5e)](https://foundryvtt.com/packages/dnd-abomination-vaults) | 14 | Licensed 2024 D&D5e adventure package; version 2.0.0 is a selected snapshot. It is separate from the PF2e implementation. |
+
+Paid packages are optional purchases, not automation dependencies. Verify the licensed release and system requirements before installing. Core verification is a publisher declaration, not a runtime test.
 
 ## Migration notes - not active recommendations
 
@@ -80,6 +107,8 @@ The **Core verified** column records the publisher-declared Foundry version visi
 | [Replacements in the Ice](https://foundryvtt.com/packages/thedmlair-replacements-in-the-ice) | 11 | Same caution for importing old adventure content. |
 | [D&D5e Item Creator](https://foundryvtt.com/packages/dnd5e-item-creator) | Core v14; documented for D&D5e 5.3.x | Hold for D&D5e 6.1.2 until a compatible release or explicit test is available. |
 | [D&D5e Crafting Core](https://foundryvtt.com/packages/dnd5e-crafting-core) | Core v14; documented for D&D5e 5.3.3 | Hold for D&D5e 6.1.2; use native crafting or evaluate a compatible alternative. |
+
+D&D5e Combat Difficulty is excluded after source review: fixed ally XP weighting, approximate CR-to-level conversion and no located automated tests. The archive's Encounter Builder 2024 is a candidate for separate validation, not an automatic replacement.
 
 Other historical packages (including summoning, older encounter/actor tools, campaign interfaces and localization) remain outside this initial release-verified shortlist until their current packages are checked. The [repository catalog](../README.md) also contains v14-declared source variants, including encounter builders, rest recovery and item utilities; source manifests are not interchangeable with released-package/runtime verification.
 

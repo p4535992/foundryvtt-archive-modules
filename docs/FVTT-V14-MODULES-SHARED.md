@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-12-25.
 
-This is the shared part of the rebuilt campaign module catalog. It contains 60 packages with a published v14 verification declaration, plus a separate shortlist of preferred tools awaiting v14 validation. Use it with **[D&D5e](FVTT-V14-MODULES-DND5E.md)**, **[Pathfinder 2e](FVTT-V14-MODULES-PF2E.md)** or **[Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md)**. The baseline is [Foundry VTT 14.371](https://foundryvtt.com/releases/14.371). System-sensitive utilities are conditional, not a claim that every feature works identically on both systems.
+This is the shared part of the rebuilt campaign module catalog. It contains 58 operational packages with a published v14 verification declaration, plus a separate shortlist of preferred tools awaiting v14 validation. Use it with **[D&D5e](FVTT-V14-MODULES-DND5E.md)**, **[Pathfinder 2e](FVTT-V14-MODULES-PF2E.md)** or **[Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md)**. The baseline is [Foundry VTT 14.371](https://foundryvtt.com/releases/14.371). System-sensitive utilities are conditional, not a claim that every feature works identically on both systems.
 
 [Repository catalog](../README.md) | [Asset guidelines](FVTT-ASSET-GUIDELINES.md)
 
@@ -12,7 +12,11 @@ This is the shared part of the rebuilt campaign module catalog. It contains 60 p
 - **Optional:** add only if your table needs the feature.
 - **Dependency:** install when required by a selected module.
 - **Conditional:** enable only after checking system support, dependencies, and overlapping features.
-- **Content:** install for the relevant adventure or library, with the appropriate license.
+- **Alternative:** choose instead of an overlapping module.
+- **Experimental:** evaluate only in a disposable world; not part of the default stack.
+- **Content:** campaign-specific data; paid products are listed separately.
+
+Selection prioritizes useful session workflows, maintainability, explicit integration, test evidence where available, and avoiding duplicate automation. Cosmetic dice replacements are deliberately outside the operational catalog.
 
 The **Core verified** column records the publisher-declared Foundry version visible on the linked official package page when reviewed. It is not the module's own version and is not an independent runtime test. A higher verified build or an open-ended compatibility range does not guarantee support on every v14 build. Open the package page and select a release whose manifest explicitly permits your exact Foundry and game-system versions. Follow the published dependency relationships rather than treating this list as a lockfile. No settings exports are included.
 
@@ -20,7 +24,7 @@ The **Core verified** column records the publisher-declared Foundry version visi
 
 ## Start with a small stack
 
-Start with the unmodified game system, then add dependencies and a small set of quality-of-life modules (Ownership Viewer, Cautious Gamemaster's Pack, Safety Tools, and Dice So Nice if desired). Add preparation tools when needed. Add combat, inventory, and audiovisual automation in separate batches, testing as a GM and a player. Avoid installing multiple modules that modify the same hook, roll, vision rule, calendar, tracker or interface.
+Start with the unmodified game system, then add dependencies and a small set of quality-of-life modules (Ownership Viewer, Cautious Gamemaster's Pack, Safety Tools). Add preparation tools when needed. Add combat, inventory, and audiovisual automation in separate batches, testing as a GM and a player. Avoid installing multiple modules that modify the same hook, roll, vision rule, calendar, tracker or interface.
 
 **Choose one workflow per feature:** native calendar or one calendar extension; native effects or one display extension; native combat tracker or one tracker replacement; native token artwork selection or one indexing workflow. Add system-specific rules automation only from the appropriate system catalog. In particular, do not install the D&D5e automation stack in PF2e or WFRP4e. Avoid treating the shared catalog as an enable-all preset.
 
@@ -43,7 +47,6 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | Recommended | [Cautious Gamemaster's Pack](https://foundryvtt.com/packages/CautiousGamemastersPack) | 14 | Prevent accidental out-of-character or GM speaker mistakes and improve chat handling. |
 | Recommended | [Ownership Viewer](https://foundryvtt.com/packages/permission_viewer) | 14 | See who can access documents; formerly Permission Viewer. |
 | Recommended | [Safety Tools](https://foundryvtt.com/packages/safety-tools) | 14 | Provide quick access to table safety signals. |
-| Recommended | [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice) | 14.371 | 3D dice; optional cosmetics on low-powered devices. |
 | Optional | [Chat Portrait](https://foundryvtt.com/packages/chat-portrait) | 14 | Character portraits and speaker identification in chat. |
 | Optional | [Chat Media](https://foundryvtt.com/packages/chat-media) | 14 | Share images and compatible video links in chat. |
 | Optional | [Share Media](https://foundryvtt.com/packages/share-media) | 14 | Present handouts and artwork to players. |
@@ -51,18 +54,18 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | Optional | [Zoom/Pan Options](https://foundryvtt.com/packages/zoom-pan-options) | 14 | Mouse and touchpad camera improvements. |
 | Optional | [Comprehend Languages](https://foundryvtt.com/packages/comprehend-languages) | 14 | Translate document text while preserving supported links and formatting; review provider privacy before sending content. |
 | Optional | [Polyglot](https://foundryvtt.com/packages/polyglot) | 14 | Language-dependent chat rendering. Confirm a working provider for the selected system; avoid duplicating native language workflows. |
-| Optional | [Simple Negotiation Tracker](https://foundryvtt.com/packages/simple-negotiation-tracker) | 14 | Manual tracking for social negotiations; does not replace system-specific rules or adjudication. |
+| Recommended | [Nik's Foundry Tweaks](https://foundryvtt.com/packages/niks-foundry-tweaks) | 14.371 | Shared dependency of Nik's DnD5e Tweaks. Individual switches for core usability fixes. Avoid overlapping targeting and automatic combatant insertion with Monk's Combat Details or other automation. |
 
 ## Campaign preparation and content
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
 | Recommended | [Pin Cushion](https://foundryvtt.com/packages/pin-cushion) | 14 | Link map notes to journals and customize pins; requires libWrapper. |
-| Recommended | [Monk's Scene Navigation](https://foundryvtt.com/packages/monks-scene-navigation) | 14 | Organize scene navigation and access. |
+| Alternative | [Monk's Scene Navigation](https://foundryvtt.com/packages/monks-scene-navigation) | 14 | Organize scene navigation and access. |
 | Recommended | [Monk's Wall Enhancement](https://foundryvtt.com/packages/monks-wall-enhancement) | 14 | Speed up editing connected walls. |
 | Recommended | [Baileywiki Mass Edit](https://foundryvtt.com/packages/multi-token-edit) | 14.367 | Aedif 3.3.9. Bulk editing, reusable presets, field randomization, linked/attached placeables and multi-layer selection. Requires libWrapper. Prefer this over separate legacy attachment and selection utilities where its workflow suffices. Paid-content creators need the appropriate commercial license. [Source](https://github.com/Aedif/multi-token-edit). |
 | Optional | [Better Rolltables](https://foundryvtt.com/packages/better-rolltables) | 14 | Enhanced tables for random encounters, loot and other generated content; check system-specific loot features. |
-| Optional | [Simple Calendar Reborn](https://foundryvtt.com/packages/foundryvtt-simple-calendar-reborn) | 14 | Campaign dates and events; successor to Simple Calendar. Use one authoritative calendar. |
+| Alternative | [Simple Calendar Reborn](https://foundryvtt.com/packages/foundryvtt-simple-calendar-reborn) | 14 | Campaign dates and events; successor to Simple Calendar. Use one authoritative calendar. |
 | Optional | [Background Scaler](https://foundryvtt.com/packages/background-scaler) | 14 | Align a map's background with the grid. |
 | Conditional | [Monk's Active Tile Triggers](https://foundryvtt.com/packages/monks-active-tiles) | 14 | Scripted interactive tiles and traps; evaluate native Scene Regions first. |
 | Optional | [Calendaria](https://foundryvtt.com/packages/calendaria) | 14 | Calendar and weather workflow; use as an alternative to native calendar features or Simple Calendar Reborn, not alongside another calendar authority. |
@@ -85,14 +88,14 @@ Start with the unmodified game system, then add dependencies and a small set of 
 
 | Priority | Module / official package | Core verified | Purpose and compatibility notes |
 | --- | --- | --- | --- |
-| Optional | [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details) | 14 | Turn cues and combat tracker enhancements; review overlap with the game system. |
+| Recommended | [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details) | 14 | Turn reminders, token selection, initiative placeholders and combat playlist management. Complementary to Midi-QOL in scope, not a certified integration. Let the active workflow own target changes; disable automatic retargeting/clearing, initiative rerolls or competing placeholders if they interfere. Source and runtime compatibility must be checked together. |
 | Optional | [Monk's Bloodsplats](https://foundryvtt.com/packages/monks-bloodsplats) | 14 | Visual markings for defeated tokens. |
 | Conditional | [Monk's TokenBar](https://foundryvtt.com/packages/monks-tokenbar) | 14 | Party overview and roll requests. Confirm the selected system adapter and compare against native party/roll-request workflows. |
-| Optional | [Smart Target](https://foundryvtt.com/packages/smarttarget) | 14 | Alternative targeting shortcuts and indicators. |
+| Alternative | [Smart Target](https://foundryvtt.com/packages/smarttarget) | 14 | Alternative targeting shortcuts and indicators. |
 | Optional | [Manage Player Targets](https://foundryvtt.com/packages/manage-player-targets) | 14 | GM-assisted targeting for players. |
 | Optional | [Tactical Grid](https://foundryvtt.com/packages/aedifs-tactical-grid) | 14.363 | Aedif; registry release 2.6.2, default-branch manifest 2.6.3 at review time. Distance and range overlays, selective grid display and cover integration. Requires libWrapper; verify the system adapter and compare with native rulers. Use the released version rather than assuming the source version is published. [Source](https://github.com/Aedif/tactical-grid). |
-| Optional | [Carousel Combat Tracker](https://foundryvtt.com/packages/combat-tracker-dock) | 14 | Alternative initiative display; avoid competing tracker interfaces. |
-| Optional | [Visual Active Effects](https://foundryvtt.com/packages/visual-active-effects) | 14 | Display and inspect temporary token effects. Choose one effect display workflow and keep native rule processing. |
+| Alternative | [Carousel Combat Tracker](https://foundryvtt.com/packages/combat-tracker-dock) | 14 | Alternative initiative display; avoid competing tracker interfaces. |
+| Alternative | [Visual Active Effects](https://foundryvtt.com/packages/visual-active-effects) | 14 | Display and inspect temporary token effects. Choose one effect display workflow and keep native rule processing. |
 | Conditional | [Damage Log](https://foundryvtt.com/packages/damage-log) | 14 | Track health changes and undo supported changes; test system HP and automation interactions. |
 | Recommended | [Sephral's Token Tooltips](https://foundryvtt.com/packages/sephrals-token-tooltips) | 14.371 | Release 1.0.14. Consolidates health estimates, hover information, defenses, movement and conditions, with per-field audience rules and visibility preview. Prefer this over separate Health Estimate and tooltip modules. D&D5e and PF2e have dedicated presets; WFRP4e uses generic/custom fields and needs runtime validation. [Source](https://github.com/Sephral/sephrals-token-tooltips); source includes automated tests for visibility, fields, formatting, presets and hit chance. Tests were inspected, not run. |
 | Optional | [DFreds Effects Panel](https://foundryvtt.com/packages/dfreds-effects-panel) | 14 | Alternative effect display; choose this or another effect HUD, and do not assume it automates system rules. |
@@ -115,13 +118,24 @@ Start with the unmodified game system, then add dependencies and a small set of 
 | Optional | [Token Magic FX](https://foundryvtt.com/packages/tokenmagic) | 14.363 | Registry release 0.8.4, maintained by Aedif. Animated filters for tokens, tiles, drawings and templates. Use the official registry release, not the old v10 manifest in Aedif's fork. Test GPU performance and coordinate effects with Sequencer and token-art overlays. |
 | Optional | [Tile Scroll](https://foundryvtt.com/packages/tile-scroll) | 14 | Animate scrolling or rotating tile textures. |
 | Optional | [Monk's Sound Enhancements](https://foundryvtt.com/packages/monks-sound-enhancements) | 14 | Playlist and sound workflow improvements. |
-| Optional | [Media Optimizer](https://foundryvtt.com/packages/media-optimizer) | 14 | Optional paid conversion tool for uploaded media; retain originals before processing. |
 | Optional | [Playlist Importer](https://foundryvtt.com/packages/playlist_import) | 14 | Import local audio folders into playlists; v14.0.2 is a selected release snapshot. Check paths and permissions before importing. |
 | Optional | [Soundbrett](https://foundryvtt.com/packages/soundbrett) | 14 | Soundboard for scene audio and effects, including a WFRP theme; optional alternative to other audio-control workflows. |
 
+## Premium shared utilities — optional purchases
+
+| Priority | Module / official package | Core verified | Purpose and compatibility notes |
+| --- | --- | --- | --- |
+| Optional | [Media Optimizer](https://foundryvtt.com/packages/media-optimizer) | 14 | Paid upload conversion utility; prefer offline asset preparation for reproducibility. Not necessary during sessions. |
+
+See the individual system catalogs for paid books and campaigns. No paid utility is required for the recommended baseline.
+
+## Excluded from the default selection
+
+Dice So Nice and Swift Dice are intentionally omitted: dice rendering is not an operational requirement. Simple Negotiation Tracker is a niche tool rather than a baseline recommendation.
+
 ## Preferred tools awaiting v14 validation
 
-Reviewed against [Aedif's public repositories](https://github.com/Aedif?tab=repositories), source manifests and [official Foundry package list](https://foundryvtt.com/community/aedif/packages) on 2026-12-25. This shortlist is deliberately separate from the 60 v14-verified entries. A v13 verification with no declared maximum is not evidence that a module works on v14. Do not force-enable these packages in a production world or change their manifests to bypass compatibility checks.
+Reviewed against [Aedif's public repositories](https://github.com/Aedif?tab=repositories), source manifests and [official Foundry package list](https://foundryvtt.com/community/aedif/packages) on 2026-12-25. This shortlist is deliberately separate from the v14-verified operational entries. A v13 verification with no declared maximum is not evidence that a module works on v14. Do not force-enable these packages in a production world or change their manifests to bypass compatibility checks.
 
 | Priority for re-evaluation | Module | Release / core verified | Purpose and decision |
 | --- | --- | --- | --- |

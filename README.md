@@ -4,7 +4,7 @@ A catalog of [p4535992](https://github.com/p4535992)’s public projects for Fou
 
 ## Campaign module catalogs and asset guidelines (v14)
 
-These practical, release-oriented guides complement the source-project archive below. Package compatibility is based on publisher declarations, not a runtime certification.
+These practical, release-oriented guides complement the source-project archive below. Package compatibility is based on publisher declarations, not a runtime certification. The operational selection favors useful, complementary tools; premium content is listed separately for each system. D&D5e uses a Midi-QOL-first automation profile.
 
 - [Shared v14 modules](docs/FVTT-V14-MODULES-SHARED.md) - libraries, general utilities, combat, scenes, media and migration notes.
 - [D&D 5e v14 modules](docs/FVTT-V14-MODULES-DND5E.md) - system-specific quality of life, automation and content.
