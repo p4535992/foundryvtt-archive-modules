@@ -4,7 +4,7 @@ Catalog snapshot: 2026-12-25. Target: [Foundry VTT 14.371](https://foundryvtt.co
 
 [Full system catalog](FVTT-V14-MODULES-PF2E.md) · [Full shared catalog](FVTT-V14-MODULES-SHARED.md) · [Asset guidelines](FVTT-ASSET-GUIDELINES.md) · [Repository index](../README.md)
 
-A curated, non-cosmetic shortlist focused on combat speed, useful automation, campaign management and high-value content. **16 entries, including 2 paid options.** This is a shortlist, not an enable-all preset or tested dependency lockfile.
+A curated, non-cosmetic shortlist focused on combat speed, useful automation, campaign management and high-value content. **17 entries, including 2 paid options.** This is a shortlist, not an enable-all preset or tested dependency lockfile.
 
 Native PF2e first. Its rule elements, degrees of success, damage and conditions remain authoritative. Use the established Workbench, Toolbelt and Dailies suite selectively and add rule-specific automation only where it fills a real gap.
 
@@ -21,7 +21,8 @@ Native PF2e first. Its rule elements, degrees of success, damage and conditions 
 | Conditional | [PF2e Automations](https://foundryvtt.com/packages/pf2e-automations) | [reyzor1991/pf2e-automations](https://github.com/reyzor1991/pf2e-automations) | Free / public | 14.360 | Additional actions, feats and spell/condition automation. Verify PF2e 8.7.2 support and test Sync Rules on a clone before applying it to campaign actors/items. |
 | Conditional | [PF2e HUD](https://foundryvtt.com/packages/pf2e-hud) | [reonZ/pf2e-hud](https://github.com/reonZ/pf2e-hud) | Free / public | 14.370 | Faster access to strikes, spells and actions. Disable redundant passive information when using Sephral's tooltips. |
 | Conditional | [PF2e Ranged Combat](https://foundryvtt.com/packages/pf2e-ranged-combat) | [JDCalvert/FVTT-PF2e-Ranged-Combat](https://github.com/JDCalvert/FVTT-PF2e-Ranged-Combat) | Free / public | 14 | Automated loading, ammunition and reload routines only when the party needs them; verify native weapon behavior first. |
-| Conditional | [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details) | [ironmonk108/monks-combat-details](https://github.com/ironmonk108/monks-combat-details) | Free / public | 14 | Use only for turn-management gaps not covered by the native tracker or PF2e helpers; avoid duplicate targeting or initiative features. |
+| Recommended | [Monk's Little Details](https://foundryvtt.com/packages/monks-little-details) | [ironmonk108/monks-little-details](https://github.com/ironmonk108/monks-little-details) | Free / public | 14 | General-purpose 14.01: quick status controls, token finding, release targets and sheet access. Keep native status definitions and disable cosmetic or overlapping features. |
+| Recommended | [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details) | [ironmonk108/monks-combat-details](https://github.com/ironmonk108/monks-combat-details) | Free / public | 14 | General-purpose 14.03: turn reminders, initiative readiness checks, combatant selection, tracker and round management, placeholders. Select only compatible functions; per-system testing is still required. |
 | Preparation | [Pathmuncher](https://foundryvtt.com/packages/pathmuncher) | [MrPrimate/pathmuncher](https://github.com/MrPrimate/pathmuncher) | Free / public | 14 | Import authorized Pathbuilder data and validate the resulting character. |
 | Optional | [Ownership Viewer](https://foundryvtt.com/packages/permission_viewer) | [mclemente/fvtt-ownership-viewer](https://github.com/mclemente/fvtt-ownership-viewer) | Free / public | 14 | Inspect ownership when preparing or diagnosing player access. |
 | Preparation | [Baileywiki Mass Edit](https://foundryvtt.com/packages/multi-token-edit) | [Aedif/multi-token-edit](https://github.com/Aedif/multi-token-edit) | Free / public | 14.367 | Bulk scene editing and reusable presets; only enable when useful. |
@@ -34,6 +35,8 @@ Native PF2e first. Its rule elements, degrees of success, damage and conditions 
 Install the system first, then resolve mandatory dependencies declared by the exact installed manifests (for example [libWrapper](https://foundryvtt.com/packages/lib-wrapper) and [socketlib](https://foundryvtt.com/packages/socketlib) only when required). Do not install all conditional rows at once. No purely animated, cosmetic dice or effects-only modules are selected. If an optional tool requires a visual library that you do not want, omit that tool rather than bypassing mandatory dependencies.
 
 ## Compatibility and conflict policy
+
+Monk's Little Details and Monk's Combat Details are complementary general-purpose utilities, not a second rules engine. Keep native PF2e conditions, damage and initiative authoritative. Avoid duplicates with Workbench, Toolbelt and PF2e HUD; do not treat 0 HP as automatic defeat without validating the system rules. Neither module declares a game-system restriction, but individual functions still need validation. Keep nonessential visual features off.
 
 Use the native system as the rule engine and choose one helper for automatic damage, persistent damage and conditions. Prefer Workbench/Toolbelt over adding a second full combat controller. Native inventory and loot are sufficient for the minimum profile. No Midi-QOL/DAE. Paid adventures are campaign choices rather than rules-engine dependencies; the native system already supplies its rules compendiums.
 

@@ -19,10 +19,10 @@ These single-table shortlists prioritize combat automation and practical campaig
 
 | System | Minimal profile | Shortlist entries | Paid options |
 | --- | --- | ---: | ---: |
-| D&D 5e | [Minimal module profile](docs/FVTT-V14-MINIMAL-DND5E.md) | 20 | 5 |
-| Pathfinder 2e | [Minimal module profile](docs/FVTT-V14-MINIMAL-PF2E.md) | 16 | 2 |
-| Warhammer Fantasy Roleplay 4e | [Minimal module profile](docs/FVTT-V14-MINIMAL-WFRP4E.md) | 14 | 3 |
-| Black Flag / Tales of the Valiant | [Minimal module profile](docs/FVTT-V14-MINIMAL-BLACK-FLAG.md) | 13 | 3 |
+| D&D 5e | [Minimal module profile](docs/FVTT-V14-MINIMAL-DND5E.md) | 21 | 5 |
+| Pathfinder 2e | [Minimal module profile](docs/FVTT-V14-MINIMAL-PF2E.md) | 17 | 2 |
+| Warhammer Fantasy Roleplay 4e | [Minimal module profile](docs/FVTT-V14-MINIMAL-WFRP4E.md) | 15 | 3 |
+| Black Flag / Tales of the Valiant | [Minimal module profile](docs/FVTT-V14-MINIMAL-BLACK-FLAG.md) | 14 | 3 |
 
 **Supported systems:** manifest and publisher declarations are identified where checked. `Intended` identifies the game's documented purpose or content, not a runtime test. `General-purpose` describes core-level utilities without a confirmed per-system compatibility matrix; adapter-based tools must be checked against the selected system. `Not confirmed` means the available metadata does not establish a reliable system scope. Historical modules retain their historical Foundry version and are not assumed compatible with v14. Standalone tools and infrastructure use `N/A` when system compatibility is not applicable.
 
@@ -101,6 +101,8 @@ This section lists interesting public Foundry VTT projects, including maintained
 | [Jack Kerouac’s Animated Spell Effects](https://github.com/p4535992/foundryvtt-jackkerouac-animated-spell-effects-variant) | Provides transparent, top-down spell animations for use on battle maps. | [v0.7.9](https://github.com/p4535992/foundryvtt-jackkerouac-animated-spell-effects-variant/blob/master/module.json) | General-purpose; system support not tested |
 | [Jack Kerouac’s Animated Spell Effects – Cartoon](https://github.com/p4535992/foundryvtt-jackkerouac-animated-spell-effects-cartoon-variant) | Provides cartoon-style spell animations with transparent backgrounds. | [v10.230](https://github.com/p4535992/foundryvtt-jackkerouac-animated-spell-effects-cartoon-variant/blob/main/module.json) | General-purpose; system support not tested |
 | [Jack Kerouac’s Spell Effects Sequencer Plugin](https://github.com/p4535992/foundryvtt-jackkerouac-sequencer-database-variant) 📦 **Archived** | Makes Jack Kerouac’s spell animations available in Sequencer. | [v10](https://github.com/p4535992/foundryvtt-jackkerouac-sequencer-database-variant/blob/master/module.json) | General-purpose; system support not tested |
+| [Monk's Combat Details](https://github.com/ironmonk108/monks-combat-details) ([Foundry](https://foundryvtt.com/packages/monks-combat-details)) | Turn reminders, initiative readiness checks, combatant selection, tracker management, round messages and placeholders. Release 14.03; use system-native rules and avoid duplicate automation. | [v14](https://github.com/ironmonk108/monks-combat-details/blob/main/module.json) | General-purpose combat utility; no manifest system restriction; validate D&D5e, PF2e, WFRP4e and Black Flag features separately. |
+| [Monk's Little Details](https://github.com/ironmonk108/monks-little-details) ([Foundry](https://foundryvtt.com/packages/monks-little-details)) | Quick status-effect controls, target clearing, token finding, sheet access and general interface improvements. Release 14.01; complements Combat Details rather than replacing it. | [v14](https://github.com/ironmonk108/monks-little-details/blob/main/module.json) | General-purpose utility; no manifest system restriction; validate individual system-sensitive features. |
 | [Note Licker](https://github.com/p4535992/foundryvtt-note-licker-variant) | Generates numbered map pins from journal titles and links notes to journal headings. | [v14](https://github.com/p4535992/foundryvtt-note-licker-variant/blob/main/module-template.json) | General-purpose; system support not tested |
 | [Phantom Tokens](https://github.com/p4535992/foundryvtt-phantomtokens-variant) | Lets you disable specific functions for individual tokens. | [v14](https://github.com/p4535992/foundryvtt-phantomtokens-variant/blob/main/module.json) | General-purpose; system support not tested |
 | [Polyglot](https://github.com/p4535992/foundryvtt-polyglot-variant) | Displays chat in fantasy scripts when a character does not understand the language. | [v14](https://github.com/p4535992/foundryvtt-polyglot-variant/blob/master/src/module.json) | Multi-system via language providers; verify selected system |

@@ -4,7 +4,7 @@ Catalog snapshot: 2026-12-25. Target: [Foundry VTT 14.371](https://foundryvtt.co
 
 [Full system catalog](FVTT-V14-MODULES-WFRP4E.md) · [Full shared catalog](FVTT-V14-MODULES-SHARED.md) · [Asset guidelines](FVTT-ASSET-GUIDELINES.md) · [Repository index](../README.md)
 
-A curated, non-cosmetic shortlist focused on combat speed, useful automation, campaign management and high-value content. **14 entries, including 3 paid options.** This is a shortlist, not an enable-all preset or tested dependency lockfile.
+A curated, non-cosmetic shortlist focused on combat speed, useful automation, campaign management and high-value content. **15 entries, including 3 paid options.** This is a shortlist, not an enable-all preset or tested dependency lockfile.
 
 Native WFRP4e combat rules plus a practical action HUD. Preserve opposed tests, Success Levels, armour, wounds, criticals and the chosen Advantage rules rather than replacing them with generic automation.
 
@@ -14,7 +14,8 @@ Native WFRP4e combat rules plus a practical action HUD. Preserve opposed tests, 
 | --- | --- | --- | --- | --- | --- |
 | Recommended | [Warhammer Battle HUD](https://foundryvtt.com/packages/warhammer-battle-hud) | [TomWa-Foundry-VTT-Workshop/warhammer-battle-hud](https://github.com/TomWa-Foundry-VTT-Workshop/warhammer-battle-hud) | Free / public | 14 | TomWa's system-aware action HUD uses native sheet calls for attacks, spells, skills, conditions and Advantage. Verify the 4e mode; use only one action HUD. |
 | Recommended | [Monk's Enhanced Journal](https://foundryvtt.com/packages/monks-enhanced-journal) | [ironmonk108/monks-enhanced-journal](https://github.com/ironmonk108/monks-enhanced-journal) | Free / public | 14 | Campaign journals, quests, notes and tabs. Release 14.02; verify journal permissions and system-specific tools. |
-| Conditional | [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details) | [ironmonk108/monks-combat-details](https://github.com/ironmonk108/monks-combat-details) | Free / public | 14 | Turn notifications and initiative handling only if needed. Confirm behavior with native opposed tests and the Advantage workflow. |
+| Recommended | [Monk's Little Details](https://foundryvtt.com/packages/monks-little-details) | [ironmonk108/monks-little-details](https://github.com/ironmonk108/monks-little-details) | Free / public | 14 | General-purpose 14.01: quick status controls, token finding, release targets and sheet access. Keep native status definitions and disable cosmetic or overlapping features. |
+| Recommended | [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details) | [ironmonk108/monks-combat-details](https://github.com/ironmonk108/monks-combat-details) | Free / public | 14 | General-purpose 14.03: turn reminders, initiative readiness checks, combatant selection, tracker and round management, placeholders. Select only compatible functions; per-system testing is still required. |
 | Conditional | [Sephral's Token Tooltips](https://foundryvtt.com/packages/sephrals-token-tooltips) | [Sephral/sephrals-token-tooltips](https://github.com/Sephral/sephrals-token-tooltips) | Free / public | 14.371 | Generic/custom WFRP fields; test wounds, defenses and GM-only visibility before use. |
 | Conditional | [WFRP4e Pursuits](https://foundryvtt.com/packages/wfrp4e-pursuits) | [Tiamanti/WFRP4e-Pursuits](https://github.com/Tiamanti/WFRP4e-Pursuits) | Free / public | 14 | Chase procedures only for campaigns using the relevant rules. Test with Up in Arms when required. |
 | Conditional | [Item Piles](https://foundryvtt.com/packages/item-piles) | [fantasycalendar/FoundryVTT-ItemPiles](https://github.com/fantasycalendar/FoundryVTT-ItemPiles) | Free / public | 14 | Loot, merchants and inventory automation; use one shop/loot engine, not overlapping journal shop automations. |
@@ -32,6 +33,8 @@ Native WFRP4e combat rules plus a practical action HUD. Preserve opposed tests, 
 Install the system first, then resolve mandatory dependencies declared by the exact installed manifests (for example [libWrapper](https://foundryvtt.com/packages/lib-wrapper) and [socketlib](https://foundryvtt.com/packages/socketlib) only when required). Do not install all conditional rows at once. No purely animated, cosmetic dice or effects-only modules are selected. If an optional tool requires a visual library that you do not want, omit that tool rather than bypassing mandatory dependencies.
 
 ## Compatibility and conflict policy
+
+Monk's Little Details and Monk's Combat Details are complementary general-purpose utilities, not a second rules engine. Preserve native opposed tests, wounds, criticals and Advantage. Verify defeated-status handling and initiative; avoid duplicate condition controls with Warhammer Battle HUD. Neither module declares a game-system restriction, but individual functions still need validation. Keep nonessential visual features off.
 
 The system itself handles most combat automation. Do not mix the Warhammer HUD with another action HUD or D&D5e combat engines. Use exactly the selected 4e Advantage variant and avoid duplicate condition automation. Enable paid supplements only when their rules are used.
 
