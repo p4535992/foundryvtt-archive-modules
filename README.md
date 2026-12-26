@@ -39,7 +39,6 @@ Modules marked **TODO** still need a v14 update. Each manifest link shows the la
 
 | Module | What it does | Default branch manifest |
 | --- | --- | --- |
-| [Additional Assets](https://github.com/p4535992/foundryvtt-additional-assest) | Provides D&D and Pathfinder tokens, portrait frames, icons, and card art. | [v14](https://github.com/p4535992/foundryvtt-additional-assest/blob/main/src/module.json) |
 | [Arms Reach](https://github.com/p4535992/foundryvtt-arms-reach) | Limits how far players can reach to interact with doors, tokens, and other objects in a scene. | [v14](https://github.com/p4535992/foundryvtt-arms-reach/blob/main/src/module.json) |
 | [Better Roll Tables](https://github.com/p4535992/foundryvtt-better-rolltables) | Extends roll tables with options for generating treasure and magic items. | [v14](https://github.com/p4535992/foundryvtt-better-rolltables/blob/master/src/module.json) |
 | [Border Control](https://github.com/p4535992/foundryvtt-border-control) | Lets you customize token borders and toggle them from the token HUD. | [v14](https://github.com/p4535992/foundryvtt-border-control/blob/main/src/module.json) |
