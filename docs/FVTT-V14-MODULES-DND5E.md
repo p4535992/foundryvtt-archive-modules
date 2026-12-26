@@ -4,7 +4,7 @@ Last reviewed: 2026-12-25.
 
 Target reference stack: Foundry VTT **14.371** with [Dungeons & Dragons Fifth Edition (dnd5e)](https://foundryvtt.com/packages/dnd5e) **6.1.2**. The official system listing declares a minimum core version of 14.367 for that system release. This is a review baseline, not a tested or pinned installation.
 
-This page contains 20 D&D-specific operational entries, plus 5 premium packages. Start with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md) for general utilities, then add the modules below. Other systems have separate [Pathfinder](FVTT-V14-MODULES-PF2E.md) and [Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md) catalogs. See also the [Black Flag Roleplaying](FVTT-V14-MODULES-BLACK-FLAG.md) catalog.
+This page contains 22 D&D-specific operational entries, plus 5 premium packages. Start with the [shared v14 module catalog](FVTT-V14-MODULES-SHARED.md) for general utilities, then add the modules below. Other systems have separate [Pathfinder](FVTT-V14-MODULES-PF2E.md) and [Warhammer Fantasy Roleplay 4e](FVTT-V14-MODULES-WFRP4E.md) catalogs. See also the [Black Flag Roleplaying](FVTT-V14-MODULES-BLACK-FLAG.md) catalog.
 
 ## How to read this catalog
 
@@ -54,6 +54,8 @@ The **Core verified** column records the publisher-declared Foundry version visi
 | Optional | [Rest Recovery for 5e](https://foundryvtt.com/packages/rest-recovery) | [roth-michael/FoundryVTT-RestRecovery](https://github.com/roth-michael/FoundryVTT-RestRecovery) | 14.371 | Version 7.0.2 is a selected snapshot. Extended rest rules; use as an alternative to native recovery where needed. |
 | Optional | [Wild Magic Surge 5e](https://foundryvtt.com/packages/wild-magic-surge-5e) | [johnnolan/wild-magic-surge-5e](https://github.com/johnnolan/wild-magic-surge-5e) | 14.367 | Reinstated after a v14 registry verification appeared. Test the chosen 2014/2024 Wild Magic rules and the current system release. |
 | Dependency | [Item Piles D&D5e](https://foundryvtt.com/packages/itempilesdnd5e) | [fantasycalendar/FoundryVTT-ItemPilesDND5e](https://github.com/fantasycalendar/FoundryVTT-ItemPilesDND5e) | 14 | System adapter for Item Piles; version 1.2.0 is a selected snapshot. Install only with a compatible Item Piles release. |
+| Conditional | [Beaver's Looting](https://foundryvtt.com/packages/beavers-looting) | [AngryBeaver/beavers-looting](https://github.com/AngryBeaver/beavers-looting) | 14 | Release 2.4.0 manifest verified with D&D5e 6.1.2; requires Beaver's Crafting 5.5.0+. Automates body searches and harvesting. Keep a single source of generated treasure; test GM authority, repeated harvest prevention and Item Piles coexistence. |
+| Conditional | [Beaver's Imbued Gear](https://foundryvtt.com/packages/beavers-imbued-gear) | [AngryBeaver/beavers-imbued-gear](https://github.com/AngryBeaver/beavers-imbued-gear) | 14 | Release 1.6.1 manifest supports D&D5e 6.0+ (verified 6.1.2); requires Looting 2.4.0+ and Crafting 5.3.2+ (effectively 5.5.0+ through Looting). Socket and essence progression using native effects or Midi-QOL; publisher declares both workflows. Test effects and loot once per event before adoption; do not combine with another socket system. Code MIT; bundled images have separate restrictions. |
 
 ## Combat automation and effects
 
