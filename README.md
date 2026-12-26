@@ -65,7 +65,7 @@ Modules marked **TODO** still need a v14 update. Each manifest link shows the la
 
 ## Very Interesting Foundry VTT Modules
 
-These public repositories have names that start with `foundryvtt-` and end with `-variant`. Each Foundry version links to the module manifest on the default branch. Standalone tools are listed without a Foundry version.
+This section lists interesting public Foundry VTT projects, including maintained `-variant` repositories and selected external projects. Each Foundry version links to the module manifest on the default branch. Standalone tools are listed without a Foundry version.
 
 | Project | What it does | Verified Foundry version |
 | --- | --- | --- |
@@ -75,6 +75,7 @@ These public repositories have names that start with `foundryvtt-` and end with 
 | [Batch Media Optimizer](https://github.com/p4535992/foundryvtt-batch-media-optimizer-variant) | Converts images, video, and audio in bulk and updates references in world documents. | [v14.364](https://github.com/p4535992/foundryvtt-batch-media-optimizer-variant/blob/main/module.json) |
 | [Big Bad Module Manager](https://github.com/p4535992/foundryvtt-bbmm-variant) | Saves presets for modules and settings, syncs user preferences, and reports changes. | [v14](https://github.com/p4535992/foundryvtt-bbmm-variant/blob/main/module.json) |
 | [Calendaria](https://github.com/p4535992/foundryvtt-calendaria-variant) | Tracks daylight and moon phases on a campaign calendar with reminders for in-game events. | [v14](https://github.com/p4535992/foundryvtt-calendaria-variant/blob/main/module.json) |
+| [Character Chat Selector](https://github.com/rlavkvmflzk/character-chat-selector) | Switch between owned actors in chat without scene tokens, including quick commands, hotkeys and portrait customization. System-agnostic; the 4.1.0 manifest declares v14 while the README still mentions v13. Review unpinned external CDN scripts before use. | [v14](https://github.com/rlavkvmflzk/character-chat-selector/blob/main/module.json) |
 | [D&D 5e Item Generator](https://github.com/p4535992/foundryvtt-item-generator-dnd5e-variant) | Creates magic items in the current world from short descriptions. | [v14](https://github.com/p4535992/foundryvtt-item-generator-dnd5e-variant/blob/main/module.json) |
 | [Don't Forget!](https://github.com/p4535992/foundryvtt-dont-forget-variant) | Gives each player a private task list for quests, character goals, and reminders. | [v14](https://github.com/p4535992/foundryvtt-dont-forget-variant/blob/main/module.json) |
 | [Downtime (D&D 5e)](https://github.com/p4535992/foundryvtt-downtime-dnd5e-variant) | Adds a character sheet tab for tracking training, spell scribing, faction reputation, and other downtime activities. | [v14](https://github.com/p4535992/foundryvtt-downtime-dnd5e-variant/blob/main/src/module.json) |
